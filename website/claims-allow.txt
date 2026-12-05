@@ -1,0 +1,7 @@
+# Structural numbers: publication year, ePrint id, theorem and proposition numbers, license version
+2009
+2012
+624
+4.2
+4.3
+4.0

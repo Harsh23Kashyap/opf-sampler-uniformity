@@ -1,0 +1,22 @@
+{
+  "paper": {"title": "Order-Preserving Symmetric Encryption", "version": "Cryptology ePrint Archive 2012/624, revision dated November 4, 2012 (full version of EUROCRYPT 2009)", "url": "https://eprint.iacr.org/2012/624", "pdf_sha256": "38daaa6213af8ba2016d12c7ca742719d02e4b3bba0c18376f99c5a141a5ad42"},
+  "depth": "express",
+  "sections_read": ["Abstract", "1 Introduction", "3.2 Security of OPE (IND-OCPA, Theorem 3.1 and proof)", "4.1 The Hypergeometric Connection", "4.2 The LazySample Algorithms (Figure 1)", "4.3 Correctness (Theorem 4.2 and proof)", "4.4 Efficiency (Proposition 4.3)", "4.5 Realizing HG", "5.2 Our OPE Scheme and its Analysis (Figure 2, Theorem 5.3)", "5.3 On Choosing N (first paragraph)"],
+  "pages_total": 28,
+  "pages_read": 17,
+  "pages_skimmed": 11,
+  "pages_read_list": [1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13, 14, 15, 16, 20, 21],
+  "pages_skimmed_list": [7, 17, 18, 19, 22, 23, 24, 25, 26, 27, 28],
+  "figures_total": 4,
+  "figures_inspected": ["Figure 1 (LazySample and LazySampleInv pseudocode, read as extracted text)", "Figure 2 (EncHG and DecHG pseudocode, read as extracted text)"],
+  "figures_not_inspected": ["Figure 3 (NHG scheme, section 6, skimmed)", "Figure 4 (NHG lazy sampler, section 6, skimmed)"],
+  "tables_note": "The paper reports no experiments and has no result tables; its results are theorems.",
+  "code": {"repo": "https://github.com/tonyo/pyope (read from the PyPI wheel)", "commit": "PyPI release 0.2.2", "license": "MIT", "files_read": [{"path": "pyope/ope.py", "lines": 208}, {"path": "pyope/stat.py", "lines": 47}]},
+  "excluded": [{"path": "pyope/hgd.py", "reason": "HG sampler internals; read only if the fidelity check points there"}, {"path": "pyope/util.py", "reason": "bit-string helper, not on the question"}, {"path": "paper section 5.1 TapeGen construction", "reason": "skimmed; pyope uses HMAC-SHA256 plus AES-CTR instead"}, {"path": "paper section 6 NHG scheme", "reason": "skimmed; not reproduced"}],
+  "open_questions": [
+    "pyope keys TapeGen on the range midpoint (or the plaintext at the leaf) alone, while Figure 2 keys it on (D, R, 0||y) or (D, R, 1||m). Does reusing coins across subproblems change the output distribution at small M and N?",
+    "pyope's sample_hgd returns in_range.start when HG returns 0, while Figure 2 sets x = d + HG, which is d. Does this shift break uniformity over order-preserving functions (Theorem 4.2)?",
+    "pyope's sample_uniform halves the range with a floor midpoint, which is exactly uniform only when the window size is a power of 2. How far from uniform is the leaf step?",
+    "What advantage does the Theorem 3.1 adversary reach against pyope for given M and N, and how does it compare with the 1/(2t) bound?"
+  ]
+}

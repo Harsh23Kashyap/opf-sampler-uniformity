@@ -1,0 +1,4873 @@
+{
+ "schema": 1,
+ "package_version": "1.0.0",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "pyope 0.2.2 put 0 of 20000 keys on the zero set its HG zero branch predicts, and so did the tape-separated variant, at each of the cells (M, N) = (3, 6), (4, 8) and (5, 10).",
+   "display_values": [
+    "0",
+    "20000",
+    "3",
+    "6",
+    "4",
+    "8",
+    "5",
+    "10",
+    "0.2.2"
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "The zero set holds 1 of 20, 12 of 70 and 21 of 252 order-preserving functions at the three cells.",
+   "display_values": [
+    "1",
+    "20",
+    "12",
+    "70",
+    "21",
+    "252"
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "Against a closed-form model of pyope's HG zero branch and leaf halving, pyope gives chi-square p = 3.5e-220 at (3, 6) and below 1e-300 at (4, 8) and (5, 10).",
+   "display_values": [
+    "3.5e-220",
+    "1e-300"
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "With leaf and inner coin tapes labelled apart and nothing else changed, the same test gives p = 0.851, 0.850 and 0.285.",
+   "display_values": [
+    "0.851",
+    "0.850",
+    "0.285"
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "All sealed primary targets were met at 3 of 3 cells, so both hypotheses are supported at these three tiny cells only.",
+   "display_values": [
+    "3"
+   ]
+  },
+  {
+   "id": "C6",
+   "text": "The control, Figure 2 implemented as written with the same keys and coin source, fits a uniform distribution with p = 0.960, 0.930 and 0.386.",
+   "display_values": [
+    "2",
+    "0.960",
+    "0.930",
+    "0.386"
+   ]
+  },
+  {
+   "id": "C7",
+   "text": "The control put 1005, 3450 and 1703 of 20000 keys on the zero set, against uniform masses of 0.05, 0.171 and 0.083, within 4 standard errors at 3 of 3 cells.",
+   "display_values": [
+    "1005",
+    "3450",
+    "1703",
+    "20000",
+    "0.05",
+    "0.171",
+    "0.083",
+    "4",
+    "3"
+   ]
+  },
+  {
+   "id": "C8",
+   "text": "The control's maximum recursion depth was 4, 4 and 5, equal to ceil(log2 N) + 1 at 3 of 3 cells; the validator did not recompute depth.",
+   "display_values": [
+    "4",
+    "5",
+    "2",
+    "1",
+    "3"
+   ]
+  },
+  {
+   "id": "C9",
+   "text": "An independent validator passed 87 of 87 checks and rejected 6 of 6 planted corruptions; a clean rerun matched every count exactly.",
+   "display_values": [
+    "87",
+    "6"
+   ]
+  },
+  {
+   "id": "C10",
+   "text": "Not run: the Theorem 3.1 big-jump adversary against pyope, pyope's floating-point HG accuracy at larger N, and a search for prior reports of these differences.",
+   "display_values": [
+    "3.1"
+   ]
+  }
+ ],
+ "cells": [
+  {
+   "M": 3,
+   "N": 6,
+   "source": "results/extension/cell-M3-N6.json",
+   "keys": 20000,
+   "functions": 20,
+   "zero_set_size": 1,
+   "uniform_expected": 1000.0,
+   "arms": {
+    "faithful": {
+     "zero_set_count": 1005,
+     "gof_vs_ideal_model_p": 0.0,
+     "gof_vs_uniform_p": 0.9598734540726345
+    },
+    "pyope": {
+     "zero_set_count": 0,
+     "gof_vs_ideal_model_p": 3.5325785426503524e-220,
+     "gof_vs_uniform_p": 0.0
+    },
+    "pyope_sep": {
+     "zero_set_count": 0,
+     "gof_vs_ideal_model_p": 0.851024176374265,
+     "gof_vs_uniform_p": 0.0
+    }
+   },
+   "rows": [
+    {
+     "f": [
+      1,
+      2,
+      3
+     ],
+     "zero": false,
+     "model_expected": 1000.0,
+     "faithful": 1014,
+     "pyope": 998,
+     "pyope_sep": 1010
+    },
+    {
+     "f": [
+      1,
+      2,
+      4
+     ],
+     "zero": false,
+     "model_expected": 750.0,
+     "faithful": 1001,
+     "pyope": 494,
+     "pyope_sep": 737
+    },
+    {
+     "f": [
+      1,
+      2,
+      5
+     ],
+     "zero": false,
+     "model_expected": 750.0,
+     "faithful": 998,
+     "pyope": 496,
+     "pyope_sep": 749
+    },
+    {
+     "f": [
+      1,
+      2,
+      6
+     ],
+     "zero": false,
+     "model_expected": 1500.0,
+     "faithful": 957,
+     "pyope": 2013,
+     "pyope_sep": 1509
+    },
+    {
+     "f": [
+      1,
+      3,
+      4
+     ],
+     "zero": false,
+     "model_expected": 750.0,
+     "faithful": 1044,
+     "pyope": 501,
+     "pyope_sep": 727
+    },
+    {
+     "f": [
+      1,
+      3,
+      5
+     ],
+     "zero": false,
+     "model_expected": 750.0,
+     "faithful": 987,
+     "pyope": 499,
+     "pyope_sep": 713
+    },
+    {
+     "f": [
+      1,
+      3,
+      6
+     ],
+     "zero": false,
+     "model_expected": 1500.0,
+     "faithful": 1005,
+     "pyope": 2016,
+     "pyope_sep": 1501
+    },
+    {
+     "f": [
+      1,
+      4,
+      5
+     ],
+     "zero": false,
+     "model_expected": 833.3,
+     "faithful": 961,
+     "pyope": 782,
+     "pyope_sep": 865
+    },
+    {
+     "f": [
+      1,
+      4,
+      6
+     ],
+     "zero": false,
+     "model_expected": 833.3,
+     "faithful": 980,
+     "pyope": 830,
+     "pyope_sep": 814
+    },
+    {
+     "f": [
+      1,
+      5,
+      6
+     ],
+     "zero": false,
+     "model_expected": 833.3,
+     "faithful": 996,
+     "pyope": 861,
+     "pyope_sep": 818
+    },
+    {
+     "f": [
+      2,
+      3,
+      4
+     ],
+     "zero": false,
+     "model_expected": 750.0,
+     "faithful": 1034,
+     "pyope": 482,
+     "pyope_sep": 800
+    },
+    {
+     "f": [
+      2,
+      3,
+      5
+     ],
+     "zero": false,
+     "model_expected": 750.0,
+     "faithful": 1015,
+     "pyope": 487,
+     "pyope_sep": 735
+    },
+    {
+     "f": [
+      2,
+      3,
+      6
+     ],
+     "zero": false,
+     "model_expected": 1500.0,
+     "faithful": 993,
+     "pyope": 2051,
+     "pyope_sep": 1468
+    },
+    {
+     "f": [
+      2,
+      4,
+      5
+     ],
+     "zero": false,
+     "model_expected": 833.3,
+     "faithful": 1001,
+     "pyope": 835,
+     "pyope_sep": 811
+    },
+    {
+     "f": [
+      2,
+      4,
+      6
+     ],
+     "zero": false,
+     "model_expected": 833.3,
+     "faithful": 1027,
+     "pyope": 856,
+     "pyope_sep": 815
+    },
+    {
+     "f": [
+      2,
+      5,
+      6
+     ],
+     "zero": false,
+     "model_expected": 833.3,
+     "faithful": 966,
+     "pyope": 792,
+     "pyope_sep": 845
+    },
+    {
+     "f": [
+      3,
+      4,
+      5
+     ],
+     "zero": false,
+     "model_expected": 1666.7,
+     "faithful": 1011,
+     "pyope": 1669,
+     "pyope_sep": 1687
+    },
+    {
+     "f": [
+      3,
+      4,
+      6
+     ],
+     "zero": false,
+     "model_expected": 1666.7,
+     "faithful": 1010,
+     "pyope": 1676,
+     "pyope_sep": 1710
+    },
+    {
+     "f": [
+      3,
+      5,
+      6
+     ],
+     "zero": false,
+     "model_expected": 1666.7,
+     "faithful": 995,
+     "pyope": 1662,
+     "pyope_sep": 1686
+    },
+    {
+     "f": [
+      4,
+      5,
+      6
+     ],
+     "zero": true,
+     "model_expected": 0.0,
+     "faithful": 1005,
+     "pyope": 0,
+     "pyope_sep": 0
+    }
+   ]
+  },
+  {
+   "M": 4,
+   "N": 8,
+   "source": "results/extension/cell-M4-N8.json",
+   "keys": 20000,
+   "functions": 70,
+   "zero_set_size": 12,
+   "uniform_expected": 285.7,
+   "arms": {
+    "faithful": {
+     "zero_set_count": 3450,
+     "gof_vs_ideal_model_p": 1.4954672320196009e-87,
+     "gof_vs_uniform_p": 0.9300954167136427
+    },
+    "pyope": {
+     "zero_set_count": 0,
+     "gof_vs_ideal_model_p": 0.0,
+     "gof_vs_uniform_p": 0.0
+    },
+    "pyope_sep": {
+     "zero_set_count": 0,
+     "gof_vs_ideal_model_p": 0.8502265997352358,
+     "gof_vs_uniform_p": 0.0
+    }
+   },
+   "rows": [
+    {
+     "f": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "zero": false,
+     "model_expected": 285.7,
+     "faithful": 280,
+     "pyope": 296,
+     "pyope_sep": 285
+    },
+    {
+     "f": [
+      1,
+      2,
+      3,
+      5
+     ],
+     "zero": false,
+     "model_expected": 285.7,
+     "faithful": 269,
+     "pyope": 159,
+     "pyope_sep": 297
+    },
+    {
+     "f": [
+      1,
+      2,
+      3,
+      6
+     ],
+     "zero": false,
+     "model_expected": 285.7,
+     "faithful": 309,
+     "pyope": 161,
+     "pyope_sep": 304
+    },
+    {
+     "f": [
+      1,
+      2,
+      3,
+      7
+     ],
+     "zero": false,
+     "model_expected": 285.7,
+     "faithful": 286,
+     "pyope": 396,
+     "pyope_sep": 271
+    },
+    {
+     "f": [
+      1,
+      2,
+      3,
+      8
+     ],
+     "zero": false,
+     "model_expected": 285.7,
+     "faithful": 277,
+     "pyope": 393,
+     "pyope_sep": 285
+    },
+    {
+     "f": [
+      1,
+      2,
+      4,
+      5
+     ],
+     "zero": false,
+     "model_expected": 285.7,
+     "faithful": 288,
+     "pyope": 127,
+     "pyope_sep": 318
+    },
+    {
+     "f": [
+      1,
+      2,
+      4,
+      6
+     ],
+     "zero": false,
+     "model_expected": 285.7,
+     "faithful": 277,
+     "pyope": 138,
+     "pyope_sep": 310
+    },
+    {
+     "f": [
+      1,
+      2,
+      4,
+      7
+     ],
+     "zero": false,
+     "model_expected": 285.7,
+     "faithful": 277,
+     "pyope": 407,
+     "pyope_sep": 300
+    },
+    {
+     "f": [
+      1,
+      2,
+      4,
+      8
+     ],
+     "zero": false,
+     "model_expected": 285.7,
+     "faithful": 293,
+     "pyope": 400,
+     "pyope_sep": 273
+    },
+    {
+     "f": [
+      1,
+      2,
+      5,
+      6
+     ],
+     "zero": false,
+     "model_expected": 285.7,
+     "faithful": 285,
+     "pyope": 301,
+     "pyope_sep": 293
+    },
+    {
+     "f": [
+      1,
+      2,
+      5,
+      7
+     ],
+     "zero": false,
+     "model_expected": 357.1,
+     "faithful": 291,
+     "pyope": 322,
+     "pyope_sep": 351
+    },
+    {
+     "f": [
+      1,
+      2,
+      5,
+      8
+     ],
+     "zero": false,
+     "model_expected": 357.1,
+     "faithful": 300,
+     "pyope": 368,
+     "pyope_sep": 367
+    },
+    {
+     "f": [
+      1,
+      2,
+      6,
+      7
+     ],
+     "zero": false,
+     "model_expected": 357.1,
+     "faithful": 306,
+     "pyope": 347,
+     "pyope_sep": 373
+    },
+    {
+     "f": [
+      1,
+      2,
+      6,
+      8
+     ],
+     "zero": false,
+     "model_expected": 357.1,
+     "faithful": 285,
+     "pyope": 346,
+     "pyope_sep": 361
+    },
+    {
+     "f": [
+      1,
+      2,
+      7,
+      8
+     ],
+     "zero": true,
+     "model_expected": 0.0,
+     "faithful": 300,
+     "pyope": 0,
+     "pyope_sep": 0
+    },
+    {
+     "f": [
+      1,
+      3,
+      4,
+      5
+     ],
+     "zero": false,
+     "model_expected": 285.7,
+     "faithful": 288,
+     "pyope": 145,
+     "pyope_sep": 290
+    },
+    {
+     "f": [
+      1,
+      3,
+      4,
+      6
+     ],
+     "zero": false,
+     "model_expected": 285.7,
+     "faithful": 283,
+     "pyope": 145,
+     "pyope_sep": 279
+    },
+    {
+     "f": [
+      1,
+      3,
+      4,
+      7
+     ],
+     "zero": false,
+     "model_expected": 285.7,
+     "faithful": 304,
+     "pyope": 444,
+     "pyope_sep": 270
+    },
+    {
+     "f": [
+      1,
+      3,
+      4,
+      8
+     ],
+     "zero": false,
+     "model_expected": 285.7,
+     "faithful": 269,
+     "pyope": 433,
+     "pyope_sep": 282
+    },
+    {
+     "f": [
+      1,
+      3,
+      5,
+      6
+     ],
+     "zero": false,
+     "model_expected": 357.1,
+     "faithful": 295,
+     "pyope": 413,
+     "pyope_sep": 364
+    },
+    {
+     "f": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "zero": false,
+     "model_expected": 446.4,
+     "faithful": 291,
+     "pyope": 514,
+     "pyope_sep": 405
+    },
+    {
+     "f": [
+      1,
+      3,
+      5,
+      8
+     ],
+     "zero": false,
+     "model_expected": 446.4,
+     "faithful": 276,
+     "pyope": 528,
+     "pyope_sep": 445
+    },
+    {
+     "f": [
+      1,
+      3,
+      6,
+      7
+     ],
+     "zero": false,
+     "model_expected": 446.4,
+     "faithful": 290,
+     "pyope": 520,
+     "pyope_sep": 431
+    },
+    {
+     "f": [
+      1,
+      3,
+      6,
+      8
+     ],
+     "zero": false,
+     "model_expected": 446.4,
+     "faithful": 265,
+     "pyope": 560,
+     "pyope_sep": 455
+    },
+    {
+     "f": [
+      1,
+      3,
+      7,
+      8
+     ],
+     "zero": true,
+     "model_expected": 0.0,
+     "faithful": 292,
+     "pyope": 0,
+     "pyope_sep": 0
+    },
+    {
+     "f": [
+      1,
+      4,
+      5,
+      6
+     ],
+     "zero": false,
+     "model_expected": 357.1,
+     "faithful": 326,
+     "pyope": 295,
+     "pyope_sep": 327
+    },
+    {
+     "f": [
+      1,
+      4,
+      5,
+      7
+     ],
+     "zero": false,
+     "model_expected": 446.4,
+     "faithful": 318,
+     "pyope": 374,
+     "pyope_sep": 441
+    },
+    {
+     "f": [
+      1,
+      4,
+      5,
+      8
+     ],
+     "zero": false,
+     "model_expected": 446.4,
+     "faithful": 288,
+     "pyope": 363,
+     "pyope_sep": 427
+    },
+    {
+     "f": [
+      1,
+      4,
+      6,
+      7
+     ],
+     "zero": false,
+     "model_expected": 446.4,
+     "faithful": 291,
+     "pyope": 358,
+     "pyope_sep": 463
+    },
+    {
+     "f": [
+      1,
+      4,
+      6,
+      8
+     ],
+     "zero": false,
+     "model_expected": 446.4,
+     "faithful": 272,
+     "pyope": 379,
+     "pyope_sep": 463
+    },
+    {
+     "f": [
+      1,
+      4,
+      7,
+      8
+     ],
+     "zero": true,
+     "model_expected": 0.0,
+     "faithful": 287,
+     "pyope": 0,
+     "pyope_sep": 0
+    },
+    {
+     "f": [
+      1,
+      5,
+      6,
+      7
+     ],
+     "zero": false,
+     "model_expected": 303.6,
+     "faithful": 304,
+     "pyope": 452,
+     "pyope_sep": 305
+    },
+    {
+     "f": [
+      1,
+      5,
+      6,
+      8
+     ],
+     "zero": false,
+     "model_expected": 303.6,
+     "faithful": 271,
+     "pyope": 158,
+     "pyope_sep": 290
+    },
+    {
+     "f": [
+      1,
+      5,
+      7,
+      8
+     ],
+     "zero": false,
+     "model_expected": 303.6,
+     "faithful": 276,
+     "pyope": 300,
+     "pyope_sep": 296
+    },
+    {
+     "f": [
+      1,
+      6,
+      7,
+      8
+     ],
+     "zero": false,
+     "model_expected": 303.6,
+     "faithful": 282,
+     "pyope": 308,
+     "pyope_sep": 272
+    },
+    {
+     "f": [
+      2,
+      3,
+      4,
+      5
+     ],
+     "zero": false,
+     "model_expected": 285.7,
+     "faithful": 283,
+     "pyope": 145,
+     "pyope_sep": 264
+    },
+    {
+     "f": [
+      2,
+      3,
+      4,
+      6
+     ],
+     "zero": false,
+     "model_expected": 285.7,
+     "faithful": 304,
+     "pyope": 153,
+     "pyope_sep": 272
+    },
+    {
+     "f": [
+      2,
+      3,
+      4,
+      7
+     ],
+     "zero": false,
+     "model_expected": 285.7,
+     "faithful": 272,
+     "pyope": 458,
+     "pyope_sep": 307
+    },
+    {
+     "f": [
+      2,
+      3,
+      4,
+      8
+     ],
+     "zero": false,
+     "model_expected": 285.7,
+     "faithful": 288,
+     "pyope": 440,
+     "pyope_sep": 302
+    },
+    {
+     "f": [
+      2,
+      3,
+      5,
+      6
+     ],
+     "zero": false,
+     "model_expected": 357.1,
+     "faithful": 291,
+     "pyope": 465,
+     "pyope_sep": 373
+    },
+    {
+     "f": [
+      2,
+      3,
+      5,
+      7
+     ],
+     "zero": false,
+     "model_expected": 446.4,
+     "faithful": 271,
+     "pyope": 528,
+     "pyope_sep": 429
+    },
+    {
+     "f": [
+      2,
+      3,
+      5,
+      8
+     ],
+     "zero": false,
+     "model_expected": 446.4,
+     "faithful": 300,
+     "pyope": 503,
+     "pyope_sep": 479
+    },
+    {
+     "f": [
+      2,
+      3,
+      6,
+      7
+     ],
+     "zero": false,
+     "model_expected": 446.4,
+     "faithful": 293,
+     "pyope": 534,
+     "pyope_sep": 442
+    },
+    {
+     "f": [
+      2,
+      3,
+      6,
+      8
+     ],
+     "zero": false,
+     "model_expected": 446.4,
+     "faithful": 285,
+     "pyope": 520,
+     "pyope_sep": 469
+    },
+    {
+     "f": [
+      2,
+      3,
+      7,
+      8
+     ],
+     "zero": true,
+     "model_expected": 0.0,
+     "faithful": 299,
+     "pyope": 0,
+     "pyope_sep": 0
+    },
+    {
+     "f": [
+      2,
+      4,
+      5,
+      6
+     ],
+     "zero": false,
+     "model_expected": 357.1,
+     "faithful": 257,
+     "pyope": 292,
+     "pyope_sep": 329
+    },
+    {
+     "f": [
+      2,
+      4,
+      5,
+      7
+     ],
+     "zero": false,
+     "model_expected": 446.4,
+     "faithful": 275,
+     "pyope": 371,
+     "pyope_sep": 438
+    },
+    {
+     "f": [
+      2,
+      4,
+      5,
+      8
+     ],
+     "zero": false,
+     "model_expected": 446.4,
+     "faithful": 300,
+     "pyope": 349,
+     "pyope_sep": 459
+    },
+    {
+     "f": [
+      2,
+      4,
+      6,
+      7
+     ],
+     "zero": false,
+     "model_expected": 446.4,
+     "faithful": 278,
+     "pyope": 352,
+     "pyope_sep": 459
+    },
+    {
+     "f": [
+      2,
+      4,
+      6,
+      8
+     ],
+     "zero": false,
+     "model_expected": 446.4,
+     "faithful": 282,
+     "pyope": 359,
+     "pyope_sep": 462
+    },
+    {
+     "f": [
+      2,
+      4,
+      7,
+      8
+     ],
+     "zero": true,
+     "model_expected": 0.0,
+     "faithful": 259,
+     "pyope": 0,
+     "pyope_sep": 0
+    },
+    {
+     "f": [
+      2,
+      5,
+      6,
+      7
+     ],
+     "zero": false,
+     "model_expected": 303.6,
+     "faithful": 274,
+     "pyope": 439,
+     "pyope_sep": 299
+    },
+    {
+     "f": [
+      2,
+      5,
+      6,
+      8
+     ],
+     "zero": false,
+     "model_expected": 303.6,
+     "faithful": 257,
+     "pyope": 136,
+     "pyope_sep": 277
+    },
+    {
+     "f": [
+      2,
+      5,
+      7,
+      8
+     ],
+     "zero": false,
+     "model_expected": 303.6,
+     "faithful": 270,
+     "pyope": 331,
+     "pyope_sep": 311
+    },
+    {
+     "f": [
+      2,
+      6,
+      7,
+      8
+     ],
+     "zero": false,
+     "model_expected": 303.6,
+     "faithful": 285,
+     "pyope": 278,
+     "pyope_sep": 279
+    },
+    {
+     "f": [
+      3,
+      4,
+      5,
+      6
+     ],
+     "zero": true,
+     "model_expected": 0.0,
+     "faithful": 264,
+     "pyope": 0,
+     "pyope_sep": 0
+    },
+    {
+     "f": [
+      3,
+      4,
+      5,
+      7
+     ],
+     "zero": true,
+     "model_expected": 0.0,
+     "faithful": 294,
+     "pyope": 0,
+     "pyope_sep": 0
+    },
+    {
+     "f": [
+      3,
+      4,
+      5,
+      8
+     ],
+     "zero": true,
+     "model_expected": 0.0,
+     "faithful": 282,
+     "pyope": 0,
+     "pyope_sep": 0
+    },
+    {
+     "f": [
+      3,
+      4,
+      6,
+      7
+     ],
+     "zero": true,
+     "model_expected": 0.0,
+     "faithful": 272,
+     "pyope": 0,
+     "pyope_sep": 0
+    },
+    {
+     "f": [
+      3,
+      4,
+      6,
+      8
+     ],
+     "zero": true,
+     "model_expected": 0.0,
+     "faithful": 297,
+     "pyope": 0,
+     "pyope_sep": 0
+    },
+    {
+     "f": [
+      3,
+      4,
+      7,
+      8
+     ],
+     "zero": true,
+     "model_expected": 0.0,
+     "faithful": 301,
+     "pyope": 0,
+     "pyope_sep": 0
+    },
+    {
+     "f": [
+      3,
+      5,
+      6,
+      7
+     ],
+     "zero": false,
+     "model_expected": 303.6,
+     "faithful": 277,
+     "pyope": 469,
+     "pyope_sep": 303
+    },
+    {
+     "f": [
+      3,
+      5,
+      6,
+      8
+     ],
+     "zero": false,
+     "model_expected": 303.6,
+     "faithful": 251,
+     "pyope": 152,
+     "pyope_sep": 324
+    },
+    {
+     "f": [
+      3,
+      5,
+      7,
+      8
+     ],
+     "zero": false,
+     "model_expected": 303.6,
+     "faithful": 305,
+     "pyope": 331,
+     "pyope_sep": 298
+    },
+    {
+     "f": [
+      3,
+      6,
+      7,
+      8
+     ],
+     "zero": false,
+     "model_expected": 303.6,
+     "faithful": 299,
+     "pyope": 296,
+     "pyope_sep": 299
+    },
+    {
+     "f": [
+      4,
+      5,
+      6,
+      7
+     ],
+     "zero": false,
+     "model_expected": 303.6,
+     "faithful": 268,
+     "pyope": 477,
+     "pyope_sep": 300
+    },
+    {
+     "f": [
+      4,
+      5,
+      6,
+      8
+     ],
+     "zero": false,
+     "model_expected": 303.6,
+     "faithful": 300,
+     "pyope": 167,
+     "pyope_sep": 320
+    },
+    {
+     "f": [
+      4,
+      5,
+      7,
+      8
+     ],
+     "zero": false,
+     "model_expected": 303.6,
+     "faithful": 282,
+     "pyope": 319,
+     "pyope_sep": 300
+    },
+    {
+     "f": [
+      4,
+      6,
+      7,
+      8
+     ],
+     "zero": false,
+     "model_expected": 303.6,
+     "faithful": 291,
+     "pyope": 286,
+     "pyope_sep": 313
+    },
+    {
+     "f": [
+      5,
+      6,
+      7,
+      8
+     ],
+     "zero": true,
+     "model_expected": 0.0,
+     "faithful": 303,
+     "pyope": 0,
+     "pyope_sep": 0
+    }
+   ]
+  },
+  {
+   "M": 5,
+   "N": 10,
+   "source": "results/extension/cell-M5-N10.json",
+   "keys": 20000,
+   "functions": 252,
+   "zero_set_size": 21,
+   "uniform_expected": 79.4,
+   "arms": {
+    "faithful": {
+     "zero_set_count": 1703,
+     "gof_vs_ideal_model_p": 0.0,
+     "gof_vs_uniform_p": 0.3860511033837291
+    },
+    "pyope": {
+     "zero_set_count": 0,
+     "gof_vs_ideal_model_p": 0.0,
+     "gof_vs_uniform_p": 0.0
+    },
+    "pyope_sep": {
+     "zero_set_count": 0,
+     "gof_vs_ideal_model_p": 0.2847790346089959,
+     "gof_vs_uniform_p": 0.0
+    }
+   },
+   "rows": [
+    {
+     "f": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "zero": false,
+     "model_expected": 79.4,
+     "faithful": 84,
+     "pyope": 81,
+     "pyope_sep": 78
+    },
+    {
+     "f": [
+      1,
+      2,
+      3,
+      4,
+      6
+     ],
+     "zero": false,
+     "model_expected": 49.6,
+     "faithful": 77,
+     "pyope": 23,
+     "pyope_sep": 57
+    },
+    {
+     "f": [
+      1,
+      2,
+      3,
+      4,
+      7
+     ],
+     "zero": false,
+     "model_expected": 49.6,
+     "faithful": 80,
+     "pyope": 17,
+     "pyope_sep": 66
+    },
+    {
+     "f": [
+      1,
+      2,
+      3,
+      4,
+      8
+     ],
+     "zero": false,
+     "model_expected": 99.2,
+     "faithful": 75,
+     "pyope": 33,
+     "pyope_sep": 92
+    },
+    {
+     "f": [
+      1,
+      2,
+      3,
+      4,
+      9
+     ],
+     "zero": false,
+     "model_expected": 99.2,
+     "faithful": 67,
+     "pyope": 162,
+     "pyope_sep": 105
+    },
+    {
+     "f": [
+      1,
+      2,
+      3,
+      4,
+      10
+     ],
+     "zero": false,
+     "model_expected": 99.2,
+     "faithful": 63,
+     "pyope": 171,
+     "pyope_sep": 98
+    },
+    {
+     "f": [
+      1,
+      2,
+      3,
+      5,
+      6
+     ],
+     "zero": false,
+     "model_expected": 49.6,
+     "faithful": 73,
+     "pyope": 24,
+     "pyope_sep": 55
+    },
+    {
+     "f": [
+      1,
+      2,
+      3,
+      5,
+      7
+     ],
+     "zero": false,
+     "model_expected": 49.6,
+     "faithful": 80,
+     "pyope": 30,
+     "pyope_sep": 46
+    },
+    {
+     "f": [
+      1,
+      2,
+      3,
+      5,
+      8
+     ],
+     "zero": false,
+     "model_expected": 99.2,
+     "faithful": 63,
+     "pyope": 41,
+     "pyope_sep": 111
+    },
+    {
+     "f": [
+      1,
+      2,
+      3,
+      5,
+      9
+     ],
+     "zero": false,
+     "model_expected": 99.2,
+     "faithful": 86,
+     "pyope": 142,
+     "pyope_sep": 118
+    },
+    {
+     "f": [
+      1,
+      2,
+      3,
+      5,
+      10
+     ],
+     "zero": false,
+     "model_expected": 99.2,
+     "faithful": 86,
+     "pyope": 167,
+     "pyope_sep": 82
+    },
+    {
+     "f": [
+      1,
+      2,
+      3,
+      6,
+      7
+     ],
+     "zero": false,
+     "model_expected": 79.4,
+     "faithful": 76,
+     "pyope": 76,
+     "pyope_sep": 81
+    },
+    {
+     "f": [
+      1,
+      2,
+      3,
+      6,
+      8
+     ],
+     "zero": false,
+     "model_expected": 79.4,
+     "faithful": 83,
+     "pyope": 94,
+     "pyope_sep": 74
+    },
+    {
+     "f": [
+      1,
+      2,
+      3,
+      6,
+      9
+     ],
+     "zero": false,
+     "model_expected": 69.4,
+     "faithful": 81,
+     "pyope": 49,
+     "pyope_sep": 54
+    },
+    {
+     "f": [
+      1,
+      2,
+      3,
+      6,
+      10
+     ],
+     "zero": false,
+     "model_expected": 69.4,
+     "faithful": 79,
+     "pyope": 89,
+     "pyope_sep": 72
+    },
+    {
+     "f": [
+      1,
+      2,
+      3,
+      7,
+      8
+     ],
+     "zero": false,
+     "model_expected": 79.4,
+     "faithful": 79,
+     "pyope": 77,
+     "pyope_sep": 77
+    },
+    {
+     "f": [
+      1,
+      2,
+      3,
+      7,
+      9
+     ],
+     "zero": false,
+     "model_expected": 69.4,
+     "faithful": 68,
+     "pyope": 48,
+     "pyope_sep": 67
+    },
+    {
+     "f": [
+      1,
+      2,
+      3,
+      7,
+      10
+     ],
+     "zero": false,
+     "model_expected": 69.4,
+     "faithful": 65,
+     "pyope": 79,
+     "pyope_sep": 76
+    },
+    {
+     "f": [
+      1,
+      2,
+      3,
+      8,
+      9
+     ],
+     "zero": false,
+     "model_expected": 138.9,
+     "faithful": 83,
+     "pyope": 97,
+     "pyope_sep": 153
+    },
+    {
+     "f": [
+      1,
+      2,
+      3,
+      8,
+      10
+     ],
+     "zero": false,
+     "model_expected": 138.9,
+     "faithful": 85,
+     "pyope": 182,
+     "pyope_sep": 137
+    },
+    {
+     "f": [
+      1,
+      2,
+      3,
+      9,
+      10
+     ],
+     "zero": true,
+     "model_expected": 0.0,
+     "faithful": 79,
+     "pyope": 0,
+     "pyope_sep": 0
+    },
+    {
+     "f": [
+      1,
+      2,
+      4,
+      5,
+      6
+     ],
+     "zero": false,
+     "model_expected": 49.6,
+     "faithful": 82,
+     "pyope": 27,
+     "pyope_sep": 38
+    },
+    {
+     "f": [
+      1,
+      2,
+      4,
+      5,
+      7
+     ],
+     "zero": false,
+     "model_expected": 49.6,
+     "faithful": 101,
+     "pyope": 16,
+     "pyope_sep": 64
+    },
+    {
+     "f": [
+      1,
+      2,
+      4,
+      5,
+      8
+     ],
+     "zero": false,
+     "model_expected": 99.2,
+     "faithful": 89,
+     "pyope": 47,
+     "pyope_sep": 109
+    },
+    {
+     "f": [
+      1,
+      2,
+      4,
+      5,
+      9
+     ],
+     "zero": false,
+     "model_expected": 99.2,
+     "faithful": 73,
+     "pyope": 160,
+     "pyope_sep": 93
+    },
+    {
+     "f": [
+      1,
+      2,
+      4,
+      5,
+      10
+     ],
+     "zero": false,
+     "model_expected": 99.2,
+     "faithful": 81,
+     "pyope": 152,
+     "pyope_sep": 106
+    },
+    {
+     "f": [
+      1,
+      2,
+      4,
+      6,
+      7
+     ],
+     "zero": false,
+     "model_expected": 79.4,
+     "faithful": 64,
+     "pyope": 86,
+     "pyope_sep": 76
+    },
+    {
+     "f": [
+      1,
+      2,
+      4,
+      6,
+      8
+     ],
+     "zero": false,
+     "model_expected": 79.4,
+     "faithful": 86,
+     "pyope": 106,
+     "pyope_sep": 91
+    },
+    {
+     "f": [
+      1,
+      2,
+      4,
+      6,
+      9
+     ],
+     "zero": false,
+     "model_expected": 69.4,
+     "faithful": 81,
+     "pyope": 56,
+     "pyope_sep": 76
+    },
+    {
+     "f": [
+      1,
+      2,
+      4,
+      6,
+      10
+     ],
+     "zero": false,
+     "model_expected": 69.4,
+     "faithful": 71,
+     "pyope": 85,
+     "pyope_sep": 74
+    },
+    {
+     "f": [
+      1,
+      2,
+      4,
+      7,
+      8
+     ],
+     "zero": false,
+     "model_expected": 79.4,
+     "faithful": 73,
+     "pyope": 86,
+     "pyope_sep": 79
+    },
+    {
+     "f": [
+      1,
+      2,
+      4,
+      7,
+      9
+     ],
+     "zero": false,
+     "model_expected": 69.4,
+     "faithful": 78,
+     "pyope": 59,
+     "pyope_sep": 69
+    },
+    {
+     "f": [
+      1,
+      2,
+      4,
+      7,
+      10
+     ],
+     "zero": false,
+     "model_expected": 69.4,
+     "faithful": 95,
+     "pyope": 95,
+     "pyope_sep": 57
+    },
+    {
+     "f": [
+      1,
+      2,
+      4,
+      8,
+      9
+     ],
+     "zero": false,
+     "model_expected": 138.9,
+     "faithful": 68,
+     "pyope": 129,
+     "pyope_sep": 160
+    },
+    {
+     "f": [
+      1,
+      2,
+      4,
+      8,
+      10
+     ],
+     "zero": false,
+     "model_expected": 138.9,
+     "faithful": 73,
+     "pyope": 170,
+     "pyope_sep": 141
+    },
+    {
+     "f": [
+      1,
+      2,
+      4,
+      9,
+      10
+     ],
+     "zero": true,
+     "model_expected": 0.0,
+     "faithful": 83,
+     "pyope": 0,
+     "pyope_sep": 0
+    },
+    {
+     "f": [
+      1,
+      2,
+      5,
+      6,
+      7
+     ],
+     "zero": false,
+     "model_expected": 79.4,
+     "faithful": 89,
+     "pyope": 69,
+     "pyope_sep": 85
+    },
+    {
+     "f": [
+      1,
+      2,
+      5,
+      6,
+      8
+     ],
+     "zero": false,
+     "model_expected": 79.4,
+     "faithful": 84,
+     "pyope": 67,
+     "pyope_sep": 82
+    },
+    {
+     "f": [
+      1,
+      2,
+      5,
+      6,
+      9
+     ],
+     "zero": false,
+     "model_expected": 69.4,
+     "faithful": 76,
+     "pyope": 57,
+     "pyope_sep": 66
+    },
+    {
+     "f": [
+      1,
+      2,
+      5,
+      6,
+      10
+     ],
+     "zero": false,
+     "model_expected": 69.4,
+     "faithful": 75,
+     "pyope": 91,
+     "pyope_sep": 60
+    },
+    {
+     "f": [
+      1,
+      2,
+      5,
+      7,
+      8
+     ],
+     "zero": false,
+     "model_expected": 79.4,
+     "faithful": 90,
+     "pyope": 72,
+     "pyope_sep": 84
+    },
+    {
+     "f": [
+      1,
+      2,
+      5,
+      7,
+      9
+     ],
+     "zero": false,
+     "model_expected": 69.4,
+     "faithful": 83,
+     "pyope": 49,
+     "pyope_sep": 61
+    },
+    {
+     "f": [
+      1,
+      2,
+      5,
+      7,
+      10
+     ],
+     "zero": false,
+     "model_expected": 69.4,
+     "faithful": 97,
+     "pyope": 77,
+     "pyope_sep": 71
+    },
+    {
+     "f": [
+      1,
+      2,
+      5,
+      8,
+      9
+     ],
+     "zero": false,
+     "model_expected": 138.9,
+     "faithful": 91,
+     "pyope": 86,
+     "pyope_sep": 138
+    },
+    {
+     "f": [
+      1,
+      2,
+      5,
+      8,
+      10
+     ],
+     "zero": false,
+     "model_expected": 138.9,
+     "faithful": 70,
+     "pyope": 175,
+     "pyope_sep": 142
+    },
+    {
+     "f": [
+      1,
+      2,
+      5,
+      9,
+      10
+     ],
+     "zero": true,
+     "model_expected": 0.0,
+     "faithful": 80,
+     "pyope": 0,
+     "pyope_sep": 0
+    },
+    {
+     "f": [
+      1,
+      2,
+      6,
+      7,
+      8
+     ],
+     "zero": false,
+     "model_expected": 79.4,
+     "faithful": 69,
+     "pyope": 77,
+     "pyope_sep": 72
+    },
+    {
+     "f": [
+      1,
+      2,
+      6,
+      7,
+      9
+     ],
+     "zero": false,
+     "model_expected": 79.4,
+     "faithful": 78,
+     "pyope": 92,
+     "pyope_sep": 88
+    },
+    {
+     "f": [
+      1,
+      2,
+      6,
+      7,
+      10
+     ],
+     "zero": false,
+     "model_expected": 79.4,
+     "faithful": 71,
+     "pyope": 62,
+     "pyope_sep": 85
+    },
+    {
+     "f": [
+      1,
+      2,
+      6,
+      8,
+      9
+     ],
+     "zero": false,
+     "model_expected": 79.4,
+     "faithful": 86,
+     "pyope": 51,
+     "pyope_sep": 71
+    },
+    {
+     "f": [
+      1,
+      2,
+      6,
+      8,
+      10
+     ],
+     "zero": false,
+     "model_expected": 79.4,
+     "faithful": 68,
+     "pyope": 32,
+     "pyope_sep": 69
+    },
+    {
+     "f": [
+      1,
+      2,
+      6,
+      9,
+      10
+     ],
+     "zero": false,
+     "model_expected": 59.5,
+     "faithful": 81,
+     "pyope": 38,
+     "pyope_sep": 65
+    },
+    {
+     "f": [
+      1,
+      2,
+      7,
+      8,
+      9
+     ],
+     "zero": false,
+     "model_expected": 79.4,
+     "faithful": 82,
+     "pyope": 141,
+     "pyope_sep": 49
+    },
+    {
+     "f": [
+      1,
+      2,
+      7,
+      8,
+      10
+     ],
+     "zero": false,
+     "model_expected": 79.4,
+     "faithful": 82,
+     "pyope": 105,
+     "pyope_sep": 90
+    },
+    {
+     "f": [
+      1,
+      2,
+      7,
+      9,
+      10
+     ],
+     "zero": false,
+     "model_expected": 59.5,
+     "faithful": 79,
+     "pyope": 29,
+     "pyope_sep": 54
+    },
+    {
+     "f": [
+      1,
+      2,
+      8,
+      9,
+      10
+     ],
+     "zero": false,
+     "model_expected": 119.0,
+     "faithful": 78,
+     "pyope": 157,
+     "pyope_sep": 108
+    },
+    {
+     "f": [
+      1,
+      3,
+      4,
+      5,
+      6
+     ],
+     "zero": false,
+     "model_expected": 49.6,
+     "faithful": 83,
+     "pyope": 22,
+     "pyope_sep": 53
+    },
+    {
+     "f": [
+      1,
+      3,
+      4,
+      5,
+      7
+     ],
+     "zero": false,
+     "model_expected": 49.6,
+     "faithful": 79,
+     "pyope": 22,
+     "pyope_sep": 38
+    },
+    {
+     "f": [
+      1,
+      3,
+      4,
+      5,
+      8
+     ],
+     "zero": false,
+     "model_expected": 99.2,
+     "faithful": 75,
+     "pyope": 43,
+     "pyope_sep": 108
+    },
+    {
+     "f": [
+      1,
+      3,
+      4,
+      5,
+      9
+     ],
+     "zero": false,
+     "model_expected": 99.2,
+     "faithful": 75,
+     "pyope": 164,
+     "pyope_sep": 98
+    },
+    {
+     "f": [
+      1,
+      3,
+      4,
+      5,
+      10
+     ],
+     "zero": false,
+     "model_expected": 99.2,
+     "faithful": 77,
+     "pyope": 156,
+     "pyope_sep": 101
+    },
+    {
+     "f": [
+      1,
+      3,
+      4,
+      6,
+      7
+     ],
+     "zero": false,
+     "model_expected": 79.4,
+     "faithful": 79,
+     "pyope": 81,
+     "pyope_sep": 77
+    },
+    {
+     "f": [
+      1,
+      3,
+      4,
+      6,
+      8
+     ],
+     "zero": false,
+     "model_expected": 79.4,
+     "faithful": 80,
+     "pyope": 79,
+     "pyope_sep": 73
+    },
+    {
+     "f": [
+      1,
+      3,
+      4,
+      6,
+      9
+     ],
+     "zero": false,
+     "model_expected": 69.4,
+     "faithful": 82,
+     "pyope": 68,
+     "pyope_sep": 72
+    },
+    {
+     "f": [
+      1,
+      3,
+      4,
+      6,
+      10
+     ],
+     "zero": false,
+     "model_expected": 69.4,
+     "faithful": 85,
+     "pyope": 86,
+     "pyope_sep": 54
+    },
+    {
+     "f": [
+      1,
+      3,
+      4,
+      7,
+      8
+     ],
+     "zero": false,
+     "model_expected": 79.4,
+     "faithful": 89,
+     "pyope": 100,
+     "pyope_sep": 81
+    },
+    {
+     "f": [
+      1,
+      3,
+      4,
+      7,
+      9
+     ],
+     "zero": false,
+     "model_expected": 69.4,
+     "faithful": 70,
+     "pyope": 54,
+     "pyope_sep": 63
+    },
+    {
+     "f": [
+      1,
+      3,
+      4,
+      7,
+      10
+     ],
+     "zero": false,
+     "model_expected": 69.4,
+     "faithful": 89,
+     "pyope": 102,
+     "pyope_sep": 59
+    },
+    {
+     "f": [
+      1,
+      3,
+      4,
+      8,
+      9
+     ],
+     "zero": false,
+     "model_expected": 138.9,
+     "faithful": 72,
+     "pyope": 127,
+     "pyope_sep": 126
+    },
+    {
+     "f": [
+      1,
+      3,
+      4,
+      8,
+      10
+     ],
+     "zero": false,
+     "model_expected": 138.9,
+     "faithful": 70,
+     "pyope": 180,
+     "pyope_sep": 137
+    },
+    {
+     "f": [
+      1,
+      3,
+      4,
+      9,
+      10
+     ],
+     "zero": true,
+     "model_expected": 0.0,
+     "faithful": 79,
+     "pyope": 0,
+     "pyope_sep": 0
+    },
+    {
+     "f": [
+      1,
+      3,
+      5,
+      6,
+      7
+     ],
+     "zero": false,
+     "model_expected": 79.4,
+     "faithful": 92,
+     "pyope": 70,
+     "pyope_sep": 66
+    },
+    {
+     "f": [
+      1,
+      3,
+      5,
+      6,
+      8
+     ],
+     "zero": false,
+     "model_expected": 79.4,
+     "faithful": 88,
+     "pyope": 49,
+     "pyope_sep": 96
+    },
+    {
+     "f": [
+      1,
+      3,
+      5,
+      6,
+      9
+     ],
+     "zero": false,
+     "model_expected": 69.4,
+     "faithful": 65,
+     "pyope": 57,
+     "pyope_sep": 70
+    },
+    {
+     "f": [
+      1,
+      3,
+      5,
+      6,
+      10
+     ],
+     "zero": false,
+     "model_expected": 69.4,
+     "faithful": 99,
+     "pyope": 73,
+     "pyope_sep": 53
+    },
+    {
+     "f": [
+      1,
+      3,
+      5,
+      7,
+      8
+     ],
+     "zero": false,
+     "model_expected": 79.4,
+     "faithful": 62,
+     "pyope": 71,
+     "pyope_sep": 71
+    },
+    {
+     "f": [
+      1,
+      3,
+      5,
+      7,
+      9
+     ],
+     "zero": false,
+     "model_expected": 69.4,
+     "faithful": 72,
+     "pyope": 51,
+     "pyope_sep": 64
+    },
+    {
+     "f": [
+      1,
+      3,
+      5,
+      7,
+      10
+     ],
+     "zero": false,
+     "model_expected": 69.4,
+     "faithful": 77,
+     "pyope": 64,
+     "pyope_sep": 76
+    },
+    {
+     "f": [
+      1,
+      3,
+      5,
+      8,
+      9
+     ],
+     "zero": false,
+     "model_expected": 138.9,
+     "faithful": 90,
+     "pyope": 92,
+     "pyope_sep": 146
+    },
+    {
+     "f": [
+      1,
+      3,
+      5,
+      8,
+      10
+     ],
+     "zero": false,
+     "model_expected": 138.9,
+     "faithful": 85,
+     "pyope": 135,
+     "pyope_sep": 145
+    },
+    {
+     "f": [
+      1,
+      3,
+      5,
+      9,
+      10
+     ],
+     "zero": true,
+     "model_expected": 0.0,
+     "faithful": 90,
+     "pyope": 0,
+     "pyope_sep": 0
+    },
+    {
+     "f": [
+      1,
+      3,
+      6,
+      7,
+      8
+     ],
+     "zero": false,
+     "model_expected": 79.4,
+     "faithful": 72,
+     "pyope": 73,
+     "pyope_sep": 91
+    },
+    {
+     "f": [
+      1,
+      3,
+      6,
+      7,
+      9
+     ],
+     "zero": false,
+     "model_expected": 79.4,
+     "faithful": 84,
+     "pyope": 96,
+     "pyope_sep": 79
+    },
+    {
+     "f": [
+      1,
+      3,
+      6,
+      7,
+      10
+     ],
+     "zero": false,
+     "model_expected": 79.4,
+     "faithful": 94,
+     "pyope": 69,
+     "pyope_sep": 80
+    },
+    {
+     "f": [
+      1,
+      3,
+      6,
+      8,
+      9
+     ],
+     "zero": false,
+     "model_expected": 79.4,
+     "faithful": 78,
+     "pyope": 52,
+     "pyope_sep": 81
+    },
+    {
+     "f": [
+      1,
+      3,
+      6,
+      8,
+      10
+     ],
+     "zero": false,
+     "model_expected": 79.4,
+     "faithful": 98,
+     "pyope": 35,
+     "pyope_sep": 74
+    },
+    {
+     "f": [
+      1,
+      3,
+      6,
+      9,
+      10
+     ],
+     "zero": false,
+     "model_expected": 59.5,
+     "faithful": 74,
+     "pyope": 38,
+     "pyope_sep": 67
+    },
+    {
+     "f": [
+      1,
+      3,
+      7,
+      8,
+      9
+     ],
+     "zero": false,
+     "model_expected": 79.4,
+     "faithful": 82,
+     "pyope": 137,
+     "pyope_sep": 88
+    },
+    {
+     "f": [
+      1,
+      3,
+      7,
+      8,
+      10
+     ],
+     "zero": false,
+     "model_expected": 79.4,
+     "faithful": 88,
+     "pyope": 90,
+     "pyope_sep": 92
+    },
+    {
+     "f": [
+      1,
+      3,
+      7,
+      9,
+      10
+     ],
+     "zero": false,
+     "model_expected": 59.5,
+     "faithful": 81,
+     "pyope": 18,
+     "pyope_sep": 58
+    },
+    {
+     "f": [
+      1,
+      3,
+      8,
+      9,
+      10
+     ],
+     "zero": false,
+     "model_expected": 119.0,
+     "faithful": 86,
+     "pyope": 162,
+     "pyope_sep": 108
+    },
+    {
+     "f": [
+      1,
+      4,
+      5,
+      6,
+      7
+     ],
+     "zero": false,
+     "model_expected": 59.5,
+     "faithful": 78,
+     "pyope": 70,
+     "pyope_sep": 62
+    },
+    {
+     "f": [
+      1,
+      4,
+      5,
+      6,
+      8
+     ],
+     "zero": false,
+     "model_expected": 59.5,
+     "faithful": 89,
+     "pyope": 62,
+     "pyope_sep": 62
+    },
+    {
+     "f": [
+      1,
+      4,
+      5,
+      6,
+      9
+     ],
+     "zero": false,
+     "model_expected": 52.1,
+     "faithful": 71,
+     "pyope": 45,
+     "pyope_sep": 48
+    },
+    {
+     "f": [
+      1,
+      4,
+      5,
+      6,
+      10
+     ],
+     "zero": false,
+     "model_expected": 52.1,
+     "faithful": 77,
+     "pyope": 62,
+     "pyope_sep": 50
+    },
+    {
+     "f": [
+      1,
+      4,
+      5,
+      7,
+      8
+     ],
+     "zero": false,
+     "model_expected": 59.5,
+     "faithful": 93,
+     "pyope": 60,
+     "pyope_sep": 58
+    },
+    {
+     "f": [
+      1,
+      4,
+      5,
+      7,
+      9
+     ],
+     "zero": false,
+     "model_expected": 52.1,
+     "faithful": 82,
+     "pyope": 38,
+     "pyope_sep": 48
+    },
+    {
+     "f": [
+      1,
+      4,
+      5,
+      7,
+      10
+     ],
+     "zero": false,
+     "model_expected": 52.1,
+     "faithful": 73,
+     "pyope": 62,
+     "pyope_sep": 52
+    },
+    {
+     "f": [
+      1,
+      4,
+      5,
+      8,
+      9
+     ],
+     "zero": false,
+     "model_expected": 104.2,
+     "faithful": 70,
+     "pyope": 99,
+     "pyope_sep": 101
+    },
+    {
+     "f": [
+      1,
+      4,
+      5,
+      8,
+      10
+     ],
+     "zero": false,
+     "model_expected": 104.2,
+     "faithful": 82,
+     "pyope": 132,
+     "pyope_sep": 93
+    },
+    {
+     "f": [
+      1,
+      4,
+      5,
+      9,
+      10
+     ],
+     "zero": true,
+     "model_expected": 0.0,
+     "faithful": 78,
+     "pyope": 0,
+     "pyope_sep": 0
+    },
+    {
+     "f": [
+      1,
+      4,
+      6,
+      7,
+      8
+     ],
+     "zero": false,
+     "model_expected": 69.4,
+     "faithful": 59,
+     "pyope": 68,
+     "pyope_sep": 61
+    },
+    {
+     "f": [
+      1,
+      4,
+      6,
+      7,
+      9
+     ],
+     "zero": false,
+     "model_expected": 69.4,
+     "faithful": 78,
+     "pyope": 73,
+     "pyope_sep": 77
+    },
+    {
+     "f": [
+      1,
+      4,
+      6,
+      7,
+      10
+     ],
+     "zero": false,
+     "model_expected": 69.4,
+     "faithful": 84,
+     "pyope": 46,
+     "pyope_sep": 77
+    },
+    {
+     "f": [
+      1,
+      4,
+      6,
+      8,
+      9
+     ],
+     "zero": false,
+     "model_expected": 69.4,
+     "faithful": 75,
+     "pyope": 73,
+     "pyope_sep": 57
+    },
+    {
+     "f": [
+      1,
+      4,
+      6,
+      8,
+      10
+     ],
+     "zero": false,
+     "model_expected": 69.4,
+     "faithful": 72,
+     "pyope": 73,
+     "pyope_sep": 56
+    },
+    {
+     "f": [
+      1,
+      4,
+      6,
+      9,
+      10
+     ],
+     "zero": false,
+     "model_expected": 52.1,
+     "faithful": 83,
+     "pyope": 65,
+     "pyope_sep": 40
+    },
+    {
+     "f": [
+      1,
+      4,
+      7,
+      8,
+      9
+     ],
+     "zero": false,
+     "model_expected": 69.4,
+     "faithful": 58,
+     "pyope": 73,
+     "pyope_sep": 68
+    },
+    {
+     "f": [
+      1,
+      4,
+      7,
+      8,
+      10
+     ],
+     "zero": false,
+     "model_expected": 69.4,
+     "faithful": 61,
+     "pyope": 55,
+     "pyope_sep": 74
+    },
+    {
+     "f": [
+      1,
+      4,
+      7,
+      9,
+      10
+     ],
+     "zero": false,
+     "model_expected": 52.1,
+     "faithful": 83,
+     "pyope": 57,
+     "pyope_sep": 47
+    },
+    {
+     "f": [
+      1,
+      4,
+      8,
+      9,
+      10
+     ],
+     "zero": false,
+     "model_expected": 104.2,
+     "faithful": 96,
+     "pyope": 85,
+     "pyope_sep": 91
+    },
+    {
+     "f": [
+      1,
+      5,
+      6,
+      7,
+      8
+     ],
+     "zero": false,
+     "model_expected": 69.4,
+     "faithful": 108,
+     "pyope": 65,
+     "pyope_sep": 76
+    },
+    {
+     "f": [
+      1,
+      5,
+      6,
+      7,
+      9
+     ],
+     "zero": false,
+     "model_expected": 69.4,
+     "faithful": 72,
+     "pyope": 76,
+     "pyope_sep": 65
+    },
+    {
+     "f": [
+      1,
+      5,
+      6,
+      7,
+      10
+     ],
+     "zero": false,
+     "model_expected": 69.4,
+     "faithful": 77,
+     "pyope": 63,
+     "pyope_sep": 84
+    },
+    {
+     "f": [
+      1,
+      5,
+      6,
+      8,
+      9
+     ],
+     "zero": false,
+     "model_expected": 69.4,
+     "faithful": 73,
+     "pyope": 105,
+     "pyope_sep": 79
+    },
+    {
+     "f": [
+      1,
+      5,
+      6,
+      8,
+      10
+     ],
+     "zero": false,
+     "model_expected": 69.4,
+     "faithful": 70,
+     "pyope": 65,
+     "pyope_sep": 58
+    },
+    {
+     "f": [
+      1,
+      5,
+      6,
+      9,
+      10
+     ],
+     "zero": false,
+     "model_expected": 52.1,
+     "faithful": 83,
+     "pyope": 59,
+     "pyope_sep": 52
+    },
+    {
+     "f": [
+      1,
+      5,
+      7,
+      8,
+      9
+     ],
+     "zero": false,
+     "model_expected": 69.4,
+     "faithful": 76,
+     "pyope": 67,
+     "pyope_sep": 65
+    },
+    {
+     "f": [
+      1,
+      5,
+      7,
+      8,
+      10
+     ],
+     "zero": false,
+     "model_expected": 69.4,
+     "faithful": 77,
+     "pyope": 46,
+     "pyope_sep": 77
+    },
+    {
+     "f": [
+      1,
+      5,
+      7,
+      9,
+      10
+     ],
+     "zero": false,
+     "model_expected": 52.1,
+     "faithful": 73,
+     "pyope": 67,
+     "pyope_sep": 60
+    },
+    {
+     "f": [
+      1,
+      5,
+      8,
+      9,
+      10
+     ],
+     "zero": false,
+     "model_expected": 104.2,
+     "faithful": 75,
+     "pyope": 82,
+     "pyope_sep": 126
+    },
+    {
+     "f": [
+      1,
+      6,
+      7,
+      8,
+      9
+     ],
+     "zero": false,
+     "model_expected": 51.6,
+     "faithful": 66,
+     "pyope": 84,
+     "pyope_sep": 46
+    },
+    {
+     "f": [
+      1,
+      6,
+      7,
+      8,
+      10
+     ],
+     "zero": false,
+     "model_expected": 51.6,
+     "faithful": 79,
+     "pyope": 22,
+     "pyope_sep": 52
+    },
+    {
+     "f": [
+      1,
+      6,
+      7,
+      9,
+      10
+     ],
+     "zero": false,
+     "model_expected": 51.6,
+     "faithful": 90,
+     "pyope": 40,
+     "pyope_sep": 33
+    },
+    {
+     "f": [
+      1,
+      6,
+      8,
+      9,
+      10
+     ],
+     "zero": false,
+     "model_expected": 51.6,
+     "faithful": 92,
+     "pyope": 60,
+     "pyope_sep": 67
+    },
+    {
+     "f": [
+      1,
+      7,
+      8,
+      9,
+      10
+     ],
+     "zero": false,
+     "model_expected": 51.6,
+     "faithful": 69,
+     "pyope": 54,
+     "pyope_sep": 55
+    },
+    {
+     "f": [
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "zero": false,
+     "model_expected": 49.6,
+     "faithful": 86,
+     "pyope": 10,
+     "pyope_sep": 46
+    },
+    {
+     "f": [
+      2,
+      3,
+      4,
+      5,
+      7
+     ],
+     "zero": false,
+     "model_expected": 49.6,
+     "faithful": 84,
+     "pyope": 20,
+     "pyope_sep": 46
+    },
+    {
+     "f": [
+      2,
+      3,
+      4,
+      5,
+      8
+     ],
+     "zero": false,
+     "model_expected": 99.2,
+     "faithful": 88,
+     "pyope": 37,
+     "pyope_sep": 82
+    },
+    {
+     "f": [
+      2,
+      3,
+      4,
+      5,
+      9
+     ],
+     "zero": false,
+     "model_expected": 99.2,
+     "faithful": 74,
+     "pyope": 164,
+     "pyope_sep": 90
+    },
+    {
+     "f": [
+      2,
+      3,
+      4,
+      5,
+      10
+     ],
+     "zero": false,
+     "model_expected": 99.2,
+     "faithful": 73,
+     "pyope": 161,
+     "pyope_sep": 107
+    },
+    {
+     "f": [
+      2,
+      3,
+      4,
+      6,
+      7
+     ],
+     "zero": false,
+     "model_expected": 79.4,
+     "faithful": 78,
+     "pyope": 83,
+     "pyope_sep": 89
+    },
+    {
+     "f": [
+      2,
+      3,
+      4,
+      6,
+      8
+     ],
+     "zero": false,
+     "model_expected": 79.4,
+     "faithful": 83,
+     "pyope": 81,
+     "pyope_sep": 72
+    },
+    {
+     "f": [
+      2,
+      3,
+      4,
+      6,
+      9
+     ],
+     "zero": false,
+     "model_expected": 69.4,
+     "faithful": 86,
+     "pyope": 71,
+     "pyope_sep": 71
+    },
+    {
+     "f": [
+      2,
+      3,
+      4,
+      6,
+      10
+     ],
+     "zero": false,
+     "model_expected": 69.4,
+     "faithful": 91,
+     "pyope": 119,
+     "pyope_sep": 59
+    },
+    {
+     "f": [
+      2,
+      3,
+      4,
+      7,
+      8
+     ],
+     "zero": false,
+     "model_expected": 79.4,
+     "faithful": 74,
+     "pyope": 80,
+     "pyope_sep": 77
+    },
+    {
+     "f": [
+      2,
+      3,
+      4,
+      7,
+      9
+     ],
+     "zero": false,
+     "model_expected": 69.4,
+     "faithful": 86,
+     "pyope": 70,
+     "pyope_sep": 65
+    },
+    {
+     "f": [
+      2,
+      3,
+      4,
+      7,
+      10
+     ],
+     "zero": false,
+     "model_expected": 69.4,
+     "faithful": 78,
+     "pyope": 90,
+     "pyope_sep": 64
+    },
+    {
+     "f": [
+      2,
+      3,
+      4,
+      8,
+      9
+     ],
+     "zero": false,
+     "model_expected": 138.9,
+     "faithful": 81,
+     "pyope": 116,
+     "pyope_sep": 166
+    },
+    {
+     "f": [
+      2,
+      3,
+      4,
+      8,
+      10
+     ],
+     "zero": false,
+     "model_expected": 138.9,
+     "faithful": 78,
+     "pyope": 205,
+     "pyope_sep": 141
+    },
+    {
+     "f": [
+      2,
+      3,
+      4,
+      9,
+      10
+     ],
+     "zero": true,
+     "model_expected": 0.0,
+     "faithful": 84,
+     "pyope": 0,
+     "pyope_sep": 0
+    },
+    {
+     "f": [
+      2,
+      3,
+      5,
+      6,
+      7
+     ],
+     "zero": false,
+     "model_expected": 79.4,
+     "faithful": 87,
+     "pyope": 63,
+     "pyope_sep": 83
+    },
+    {
+     "f": [
+      2,
+      3,
+      5,
+      6,
+      8
+     ],
+     "zero": false,
+     "model_expected": 79.4,
+     "faithful": 79,
+     "pyope": 76,
+     "pyope_sep": 76
+    },
+    {
+     "f": [
+      2,
+      3,
+      5,
+      6,
+      9
+     ],
+     "zero": false,
+     "model_expected": 69.4,
+     "faithful": 80,
+     "pyope": 46,
+     "pyope_sep": 74
+    },
+    {
+     "f": [
+      2,
+      3,
+      5,
+      6,
+      10
+     ],
+     "zero": false,
+     "model_expected": 69.4,
+     "faithful": 81,
+     "pyope": 64,
+     "pyope_sep": 74
+    },
+    {
+     "f": [
+      2,
+      3,
+      5,
+      7,
+      8
+     ],
+     "zero": false,
+     "model_expected": 79.4,
+     "faithful": 77,
+     "pyope": 66,
+     "pyope_sep": 80
+    },
+    {
+     "f": [
+      2,
+      3,
+      5,
+      7,
+      9
+     ],
+     "zero": false,
+     "model_expected": 69.4,
+     "faithful": 68,
+     "pyope": 38,
+     "pyope_sep": 79
+    },
+    {
+     "f": [
+      2,
+      3,
+      5,
+      7,
+      10
+     ],
+     "zero": false,
+     "model_expected": 69.4,
+     "faithful": 83,
+     "pyope": 80,
+     "pyope_sep": 81
+    },
+    {
+     "f": [
+      2,
+      3,
+      5,
+      8,
+      9
+     ],
+     "zero": false,
+     "model_expected": 138.9,
+     "faithful": 87,
+     "pyope": 92,
+     "pyope_sep": 140
+    },
+    {
+     "f": [
+      2,
+      3,
+      5,
+      8,
+      10
+     ],
+     "zero": false,
+     "model_expected": 138.9,
+     "faithful": 98,
+     "pyope": 160,
+     "pyope_sep": 130
+    },
+    {
+     "f": [
+      2,
+      3,
+      5,
+      9,
+      10
+     ],
+     "zero": true,
+     "model_expected": 0.0,
+     "faithful": 97,
+     "pyope": 0,
+     "pyope_sep": 0
+    },
+    {
+     "f": [
+      2,
+      3,
+      6,
+      7,
+      8
+     ],
+     "zero": false,
+     "model_expected": 79.4,
+     "faithful": 79,
+     "pyope": 73,
+     "pyope_sep": 75
+    },
+    {
+     "f": [
+      2,
+      3,
+      6,
+      7,
+      9
+     ],
+     "zero": false,
+     "model_expected": 79.4,
+     "faithful": 77,
+     "pyope": 79,
+     "pyope_sep": 93
+    },
+    {
+     "f": [
+      2,
+      3,
+      6,
+      7,
+      10
+     ],
+     "zero": false,
+     "model_expected": 79.4,
+     "faithful": 74,
+     "pyope": 85,
+     "pyope_sep": 70
+    },
+    {
+     "f": [
+      2,
+      3,
+      6,
+      8,
+      9
+     ],
+     "zero": false,
+     "model_expected": 79.4,
+     "faithful": 81,
+     "pyope": 49,
+     "pyope_sep": 79
+    },
+    {
+     "f": [
+      2,
+      3,
+      6,
+      8,
+      10
+     ],
+     "zero": false,
+     "model_expected": 79.4,
+     "faithful": 84,
+     "pyope": 34,
+     "pyope_sep": 86
+    },
+    {
+     "f": [
+      2,
+      3,
+      6,
+      9,
+      10
+     ],
+     "zero": false,
+     "model_expected": 59.5,
+     "faithful": 76,
+     "pyope": 26,
+     "pyope_sep": 57
+    },
+    {
+     "f": [
+      2,
+      3,
+      7,
+      8,
+      9
+     ],
+     "zero": false,
+     "model_expected": 79.4,
+     "faithful": 59,
+     "pyope": 153,
+     "pyope_sep": 80
+    },
+    {
+     "f": [
+      2,
+      3,
+      7,
+      8,
+      10
+     ],
+     "zero": false,
+     "model_expected": 79.4,
+     "faithful": 82,
+     "pyope": 93,
+     "pyope_sep": 84
+    },
+    {
+     "f": [
+      2,
+      3,
+      7,
+      9,
+      10
+     ],
+     "zero": false,
+     "model_expected": 59.5,
+     "faithful": 88,
+     "pyope": 27,
+     "pyope_sep": 58
+    },
+    {
+     "f": [
+      2,
+      3,
+      8,
+      9,
+      10
+     ],
+     "zero": false,
+     "model_expected": 119.0,
+     "faithful": 88,
+     "pyope": 187,
+     "pyope_sep": 107
+    },
+    {
+     "f": [
+      2,
+      4,
+      5,
+      6,
+      7
+     ],
+     "zero": false,
+     "model_expected": 59.5,
+     "faithful": 61,
+     "pyope": 74,
+     "pyope_sep": 59
+    },
+    {
+     "f": [
+      2,
+      4,
+      5,
+      6,
+      8
+     ],
+     "zero": false,
+     "model_expected": 59.5,
+     "faithful": 67,
+     "pyope": 54,
+     "pyope_sep": 48
+    },
+    {
+     "f": [
+      2,
+      4,
+      5,
+      6,
+      9
+     ],
+     "zero": false,
+     "model_expected": 52.1,
+     "faithful": 83,
+     "pyope": 52,
+     "pyope_sep": 44
+    },
+    {
+     "f": [
+      2,
+      4,
+      5,
+      6,
+      10
+     ],
+     "zero": false,
+     "model_expected": 52.1,
+     "faithful": 95,
+     "pyope": 56,
+     "pyope_sep": 49
+    },
+    {
+     "f": [
+      2,
+      4,
+      5,
+      7,
+      8
+     ],
+     "zero": false,
+     "model_expected": 59.5,
+     "faithful": 77,
+     "pyope": 65,
+     "pyope_sep": 60
+    },
+    {
+     "f": [
+      2,
+      4,
+      5,
+      7,
+      9
+     ],
+     "zero": false,
+     "model_expected": 52.1,
+     "faithful": 80,
+     "pyope": 42,
+     "pyope_sep": 42
+    },
+    {
+     "f": [
+      2,
+      4,
+      5,
+      7,
+      10
+     ],
+     "zero": false,
+     "model_expected": 52.1,
+     "faithful": 68,
+     "pyope": 71,
+     "pyope_sep": 64
+    },
+    {
+     "f": [
+      2,
+      4,
+      5,
+      8,
+      9
+     ],
+     "zero": false,
+     "model_expected": 104.2,
+     "faithful": 79,
+     "pyope": 87,
+     "pyope_sep": 98
+    },
+    {
+     "f": [
+      2,
+      4,
+      5,
+      8,
+      10
+     ],
+     "zero": false,
+     "model_expected": 104.2,
+     "faithful": 89,
+     "pyope": 102,
+     "pyope_sep": 120
+    },
+    {
+     "f": [
+      2,
+      4,
+      5,
+      9,
+      10
+     ],
+     "zero": true,
+     "model_expected": 0.0,
+     "faithful": 71,
+     "pyope": 0,
+     "pyope_sep": 0
+    },
+    {
+     "f": [
+      2,
+      4,
+      6,
+      7,
+      8
+     ],
+     "zero": false,
+     "model_expected": 69.4,
+     "faithful": 66,
+     "pyope": 61,
+     "pyope_sep": 57
+    },
+    {
+     "f": [
+      2,
+      4,
+      6,
+      7,
+      9
+     ],
+     "zero": false,
+     "model_expected": 69.4,
+     "faithful": 71,
+     "pyope": 93,
+     "pyope_sep": 65
+    },
+    {
+     "f": [
+      2,
+      4,
+      6,
+      7,
+      10
+     ],
+     "zero": false,
+     "model_expected": 69.4,
+     "faithful": 62,
+     "pyope": 57,
+     "pyope_sep": 64
+    },
+    {
+     "f": [
+      2,
+      4,
+      6,
+      8,
+      9
+     ],
+     "zero": false,
+     "model_expected": 69.4,
+     "faithful": 90,
+     "pyope": 100,
+     "pyope_sep": 69
+    },
+    {
+     "f": [
+      2,
+      4,
+      6,
+      8,
+      10
+     ],
+     "zero": false,
+     "model_expected": 69.4,
+     "faithful": 79,
+     "pyope": 53,
+     "pyope_sep": 54
+    },
+    {
+     "f": [
+      2,
+      4,
+      6,
+      9,
+      10
+     ],
+     "zero": false,
+     "model_expected": 52.1,
+     "faithful": 87,
+     "pyope": 77,
+     "pyope_sep": 54
+    },
+    {
+     "f": [
+      2,
+      4,
+      7,
+      8,
+      9
+     ],
+     "zero": false,
+     "model_expected": 69.4,
+     "faithful": 88,
+     "pyope": 77,
+     "pyope_sep": 76
+    },
+    {
+     "f": [
+      2,
+      4,
+      7,
+      8,
+      10
+     ],
+     "zero": false,
+     "model_expected": 69.4,
+     "faithful": 84,
+     "pyope": 45,
+     "pyope_sep": 71
+    },
+    {
+     "f": [
+      2,
+      4,
+      7,
+      9,
+      10
+     ],
+     "zero": false,
+     "model_expected": 52.1,
+     "faithful": 83,
+     "pyope": 58,
+     "pyope_sep": 55
+    },
+    {
+     "f": [
+      2,
+      4,
+      8,
+      9,
+      10
+     ],
+     "zero": false,
+     "model_expected": 104.2,
+     "faithful": 87,
+     "pyope": 94,
+     "pyope_sep": 105
+    },
+    {
+     "f": [
+      2,
+      5,
+      6,
+      7,
+      8
+     ],
+     "zero": false,
+     "model_expected": 69.4,
+     "faithful": 82,
+     "pyope": 79,
+     "pyope_sep": 79
+    },
+    {
+     "f": [
+      2,
+      5,
+      6,
+      7,
+      9
+     ],
+     "zero": false,
+     "model_expected": 69.4,
+     "faithful": 71,
+     "pyope": 87,
+     "pyope_sep": 69
+    },
+    {
+     "f": [
+      2,
+      5,
+      6,
+      7,
+      10
+     ],
+     "zero": false,
+     "model_expected": 69.4,
+     "faithful": 82,
+     "pyope": 55,
+     "pyope_sep": 66
+    },
+    {
+     "f": [
+      2,
+      5,
+      6,
+      8,
+      9
+     ],
+     "zero": false,
+     "model_expected": 69.4,
+     "faithful": 65,
+     "pyope": 91,
+     "pyope_sep": 69
+    },
+    {
+     "f": [
+      2,
+      5,
+      6,
+      8,
+      10
+     ],
+     "zero": false,
+     "model_expected": 69.4,
+     "faithful": 71,
+     "pyope": 58,
+     "pyope_sep": 68
+    },
+    {
+     "f": [
+      2,
+      5,
+      6,
+      9,
+      10
+     ],
+     "zero": false,
+     "model_expected": 52.1,
+     "faithful": 66,
+     "pyope": 58,
+     "pyope_sep": 65
+    },
+    {
+     "f": [
+      2,
+      5,
+      7,
+      8,
+      9
+     ],
+     "zero": false,
+     "model_expected": 69.4,
+     "faithful": 101,
+     "pyope": 68,
+     "pyope_sep": 66
+    },
+    {
+     "f": [
+      2,
+      5,
+      7,
+      8,
+      10
+     ],
+     "zero": false,
+     "model_expected": 69.4,
+     "faithful": 102,
+     "pyope": 36,
+     "pyope_sep": 61
+    },
+    {
+     "f": [
+      2,
+      5,
+      7,
+      9,
+      10
+     ],
+     "zero": false,
+     "model_expected": 52.1,
+     "faithful": 83,
+     "pyope": 70,
+     "pyope_sep": 56
+    },
+    {
+     "f": [
+      2,
+      5,
+      8,
+      9,
+      10
+     ],
+     "zero": false,
+     "model_expected": 104.2,
+     "faithful": 66,
+     "pyope": 89,
+     "pyope_sep": 113
+    },
+    {
+     "f": [
+      2,
+      6,
+      7,
+      8,
+      9
+     ],
+     "zero": false,
+     "model_expected": 51.6,
+     "faithful": 89,
+     "pyope": 73,
+     "pyope_sep": 54
+    },
+    {
+     "f": [
+      2,
+      6,
+      7,
+      8,
+      10
+     ],
+     "zero": false,
+     "model_expected": 51.6,
+     "faithful": 76,
+     "pyope": 15,
+     "pyope_sep": 39
+    },
+    {
+     "f": [
+      2,
+      6,
+      7,
+      9,
+      10
+     ],
+     "zero": false,
+     "model_expected": 51.6,
+     "faithful": 63,
+     "pyope": 55,
+     "pyope_sep": 54
+    },
+    {
+     "f": [
+      2,
+      6,
+      8,
+      9,
+      10
+     ],
+     "zero": false,
+     "model_expected": 51.6,
+     "faithful": 64,
+     "pyope": 48,
+     "pyope_sep": 53
+    },
+    {
+     "f": [
+      2,
+      7,
+      8,
+      9,
+      10
+     ],
+     "zero": false,
+     "model_expected": 51.6,
+     "faithful": 82,
+     "pyope": 55,
+     "pyope_sep": 49
+    },
+    {
+     "f": [
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "zero": false,
+     "model_expected": 119.0,
+     "faithful": 81,
+     "pyope": 130,
+     "pyope_sep": 111
+    },
+    {
+     "f": [
+      3,
+      4,
+      5,
+      6,
+      8
+     ],
+     "zero": false,
+     "model_expected": 119.0,
+     "faithful": 80,
+     "pyope": 119,
+     "pyope_sep": 123
+    },
+    {
+     "f": [
+      3,
+      4,
+      5,
+      6,
+      9
+     ],
+     "zero": false,
+     "model_expected": 104.2,
+     "faithful": 80,
+     "pyope": 76,
+     "pyope_sep": 109
+    },
+    {
+     "f": [
+      3,
+      4,
+      5,
+      6,
+      10
+     ],
+     "zero": false,
+     "model_expected": 104.2,
+     "faithful": 77,
+     "pyope": 123,
+     "pyope_sep": 104
+    },
+    {
+     "f": [
+      3,
+      4,
+      5,
+      7,
+      8
+     ],
+     "zero": false,
+     "model_expected": 119.0,
+     "faithful": 75,
+     "pyope": 104,
+     "pyope_sep": 140
+    },
+    {
+     "f": [
+      3,
+      4,
+      5,
+      7,
+      9
+     ],
+     "zero": false,
+     "model_expected": 104.2,
+     "faithful": 78,
+     "pyope": 79,
+     "pyope_sep": 108
+    },
+    {
+     "f": [
+      3,
+      4,
+      5,
+      7,
+      10
+     ],
+     "zero": false,
+     "model_expected": 104.2,
+     "faithful": 72,
+     "pyope": 118,
+     "pyope_sep": 118
+    },
+    {
+     "f": [
+      3,
+      4,
+      5,
+      8,
+      9
+     ],
+     "zero": false,
+     "model_expected": 208.3,
+     "faithful": 82,
+     "pyope": 178,
+     "pyope_sep": 211
+    },
+    {
+     "f": [
+      3,
+      4,
+      5,
+      8,
+      10
+     ],
+     "zero": false,
+     "model_expected": 208.3,
+     "faithful": 81,
+     "pyope": 267,
+     "pyope_sep": 213
+    },
+    {
+     "f": [
+      3,
+      4,
+      5,
+      9,
+      10
+     ],
+     "zero": true,
+     "model_expected": 0.0,
+     "faithful": 91,
+     "pyope": 0,
+     "pyope_sep": 0
+    },
+    {
+     "f": [
+      3,
+      4,
+      6,
+      7,
+      8
+     ],
+     "zero": false,
+     "model_expected": 138.9,
+     "faithful": 89,
+     "pyope": 137,
+     "pyope_sep": 138
+    },
+    {
+     "f": [
+      3,
+      4,
+      6,
+      7,
+      9
+     ],
+     "zero": false,
+     "model_expected": 138.9,
+     "faithful": 88,
+     "pyope": 144,
+     "pyope_sep": 157
+    },
+    {
+     "f": [
+      3,
+      4,
+      6,
+      7,
+      10
+     ],
+     "zero": false,
+     "model_expected": 138.9,
+     "faithful": 78,
+     "pyope": 106,
+     "pyope_sep": 140
+    },
+    {
+     "f": [
+      3,
+      4,
+      6,
+      8,
+      9
+     ],
+     "zero": false,
+     "model_expected": 138.9,
+     "faithful": 71,
+     "pyope": 212,
+     "pyope_sep": 128
+    },
+    {
+     "f": [
+      3,
+      4,
+      6,
+      8,
+      10
+     ],
+     "zero": false,
+     "model_expected": 138.9,
+     "faithful": 75,
+     "pyope": 139,
+     "pyope_sep": 148
+    },
+    {
+     "f": [
+      3,
+      4,
+      6,
+      9,
+      10
+     ],
+     "zero": false,
+     "model_expected": 104.2,
+     "faithful": 99,
+     "pyope": 133,
+     "pyope_sep": 121
+    },
+    {
+     "f": [
+      3,
+      4,
+      7,
+      8,
+      9
+     ],
+     "zero": false,
+     "model_expected": 138.9,
+     "faithful": 63,
+     "pyope": 147,
+     "pyope_sep": 129
+    },
+    {
+     "f": [
+      3,
+      4,
+      7,
+      8,
+      10
+     ],
+     "zero": false,
+     "model_expected": 138.9,
+     "faithful": 66,
+     "pyope": 75,
+     "pyope_sep": 144
+    },
+    {
+     "f": [
+      3,
+      4,
+      7,
+      9,
+      10
+     ],
+     "zero": false,
+     "model_expected": 104.2,
+     "faithful": 88,
+     "pyope": 134,
+     "pyope_sep": 95
+    },
+    {
+     "f": [
+      3,
+      4,
+      8,
+      9,
+      10
+     ],
+     "zero": false,
+     "model_expected": 208.3,
+     "faithful": 92,
+     "pyope": 152,
+     "pyope_sep": 205
+    },
+    {
+     "f": [
+      3,
+      5,
+      6,
+      7,
+      8
+     ],
+     "zero": false,
+     "model_expected": 138.9,
+     "faithful": 77,
+     "pyope": 118,
+     "pyope_sep": 143
+    },
+    {
+     "f": [
+      3,
+      5,
+      6,
+      7,
+      9
+     ],
+     "zero": false,
+     "model_expected": 138.9,
+     "faithful": 65,
+     "pyope": 174,
+     "pyope_sep": 135
+    },
+    {
+     "f": [
+      3,
+      5,
+      6,
+      7,
+      10
+     ],
+     "zero": false,
+     "model_expected": 138.9,
+     "faithful": 81,
+     "pyope": 102,
+     "pyope_sep": 140
+    },
+    {
+     "f": [
+      3,
+      5,
+      6,
+      8,
+      9
+     ],
+     "zero": false,
+     "model_expected": 138.9,
+     "faithful": 69,
+     "pyope": 200,
+     "pyope_sep": 115
+    },
+    {
+     "f": [
+      3,
+      5,
+      6,
+      8,
+      10
+     ],
+     "zero": false,
+     "model_expected": 138.9,
+     "faithful": 77,
+     "pyope": 137,
+     "pyope_sep": 143
+    },
+    {
+     "f": [
+      3,
+      5,
+      6,
+      9,
+      10
+     ],
+     "zero": false,
+     "model_expected": 104.2,
+     "faithful": 85,
+     "pyope": 125,
+     "pyope_sep": 94
+    },
+    {
+     "f": [
+      3,
+      5,
+      7,
+      8,
+      9
+     ],
+     "zero": false,
+     "model_expected": 138.9,
+     "faithful": 81,
+     "pyope": 128,
+     "pyope_sep": 137
+    },
+    {
+     "f": [
+      3,
+      5,
+      7,
+      8,
+      10
+     ],
+     "zero": false,
+     "model_expected": 138.9,
+     "faithful": 84,
+     "pyope": 91,
+     "pyope_sep": 146
+    },
+    {
+     "f": [
+      3,
+      5,
+      7,
+      9,
+      10
+     ],
+     "zero": false,
+     "model_expected": 104.2,
+     "faithful": 72,
+     "pyope": 134,
+     "pyope_sep": 110
+    },
+    {
+     "f": [
+      3,
+      5,
+      8,
+      9,
+      10
+     ],
+     "zero": false,
+     "model_expected": 208.3,
+     "faithful": 84,
+     "pyope": 193,
+     "pyope_sep": 197
+    },
+    {
+     "f": [
+      3,
+      6,
+      7,
+      8,
+      9
+     ],
+     "zero": false,
+     "model_expected": 103.2,
+     "faithful": 75,
+     "pyope": 163,
+     "pyope_sep": 92
+    },
+    {
+     "f": [
+      3,
+      6,
+      7,
+      8,
+      10
+     ],
+     "zero": false,
+     "model_expected": 103.2,
+     "faithful": 77,
+     "pyope": 36,
+     "pyope_sep": 92
+    },
+    {
+     "f": [
+      3,
+      6,
+      7,
+      9,
+      10
+     ],
+     "zero": false,
+     "model_expected": 103.2,
+     "faithful": 84,
+     "pyope": 81,
+     "pyope_sep": 110
+    },
+    {
+     "f": [
+      3,
+      6,
+      8,
+      9,
+      10
+     ],
+     "zero": false,
+     "model_expected": 103.2,
+     "faithful": 94,
+     "pyope": 107,
+     "pyope_sep": 96
+    },
+    {
+     "f": [
+      3,
+      7,
+      8,
+      9,
+      10
+     ],
+     "zero": false,
+     "model_expected": 103.2,
+     "faithful": 90,
+     "pyope": 104,
+     "pyope_sep": 87
+    },
+    {
+     "f": [
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "zero": true,
+     "model_expected": 0.0,
+     "faithful": 62,
+     "pyope": 0,
+     "pyope_sep": 0
+    },
+    {
+     "f": [
+      4,
+      5,
+      6,
+      7,
+      9
+     ],
+     "zero": true,
+     "model_expected": 0.0,
+     "faithful": 80,
+     "pyope": 0,
+     "pyope_sep": 0
+    },
+    {
+     "f": [
+      4,
+      5,
+      6,
+      7,
+      10
+     ],
+     "zero": true,
+     "model_expected": 0.0,
+     "faithful": 80,
+     "pyope": 0,
+     "pyope_sep": 0
+    },
+    {
+     "f": [
+      4,
+      5,
+      6,
+      8,
+      9
+     ],
+     "zero": true,
+     "model_expected": 0.0,
+     "faithful": 78,
+     "pyope": 0,
+     "pyope_sep": 0
+    },
+    {
+     "f": [
+      4,
+      5,
+      6,
+      8,
+      10
+     ],
+     "zero": true,
+     "model_expected": 0.0,
+     "faithful": 74,
+     "pyope": 0,
+     "pyope_sep": 0
+    },
+    {
+     "f": [
+      4,
+      5,
+      6,
+      9,
+      10
+     ],
+     "zero": true,
+     "model_expected": 0.0,
+     "faithful": 89,
+     "pyope": 0,
+     "pyope_sep": 0
+    },
+    {
+     "f": [
+      4,
+      5,
+      7,
+      8,
+      9
+     ],
+     "zero": true,
+     "model_expected": 0.0,
+     "faithful": 84,
+     "pyope": 0,
+     "pyope_sep": 0
+    },
+    {
+     "f": [
+      4,
+      5,
+      7,
+      8,
+      10
+     ],
+     "zero": true,
+     "model_expected": 0.0,
+     "faithful": 83,
+     "pyope": 0,
+     "pyope_sep": 0
+    },
+    {
+     "f": [
+      4,
+      5,
+      7,
+      9,
+      10
+     ],
+     "zero": true,
+     "model_expected": 0.0,
+     "faithful": 82,
+     "pyope": 0,
+     "pyope_sep": 0
+    },
+    {
+     "f": [
+      4,
+      5,
+      8,
+      9,
+      10
+     ],
+     "zero": true,
+     "model_expected": 0.0,
+     "faithful": 74,
+     "pyope": 0,
+     "pyope_sep": 0
+    },
+    {
+     "f": [
+      4,
+      6,
+      7,
+      8,
+      9
+     ],
+     "zero": false,
+     "model_expected": 103.2,
+     "faithful": 90,
+     "pyope": 159,
+     "pyope_sep": 105
+    },
+    {
+     "f": [
+      4,
+      6,
+      7,
+      8,
+      10
+     ],
+     "zero": false,
+     "model_expected": 103.2,
+     "faithful": 73,
+     "pyope": 36,
+     "pyope_sep": 126
+    },
+    {
+     "f": [
+      4,
+      6,
+      7,
+      9,
+      10
+     ],
+     "zero": false,
+     "model_expected": 103.2,
+     "faithful": 88,
+     "pyope": 100,
+     "pyope_sep": 93
+    },
+    {
+     "f": [
+      4,
+      6,
+      8,
+      9,
+      10
+     ],
+     "zero": false,
+     "model_expected": 103.2,
+     "faithful": 75,
+     "pyope": 102,
+     "pyope_sep": 113
+    },
+    {
+     "f": [
+      4,
+      7,
+      8,
+      9,
+      10
+     ],
+     "zero": false,
+     "model_expected": 103.2,
+     "faithful": 74,
+     "pyope": 91,
+     "pyope_sep": 118
+    },
+    {
+     "f": [
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "zero": false,
+     "model_expected": 103.2,
+     "faithful": 72,
+     "pyope": 177,
+     "pyope_sep": 80
+    },
+    {
+     "f": [
+      5,
+      6,
+      7,
+      8,
+      10
+     ],
+     "zero": false,
+     "model_expected": 103.2,
+     "faithful": 67,
+     "pyope": 38,
+     "pyope_sep": 124
+    },
+    {
+     "f": [
+      5,
+      6,
+      7,
+      9,
+      10
+     ],
+     "zero": false,
+     "model_expected": 103.2,
+     "faithful": 86,
+     "pyope": 100,
+     "pyope_sep": 92
+    },
+    {
+     "f": [
+      5,
+      6,
+      8,
+      9,
+      10
+     ],
+     "zero": false,
+     "model_expected": 103.2,
+     "faithful": 65,
+     "pyope": 109,
+     "pyope_sep": 113
+    },
+    {
+     "f": [
+      5,
+      7,
+      8,
+      9,
+      10
+     ],
+     "zero": false,
+     "model_expected": 103.2,
+     "faithful": 77,
+     "pyope": 117,
+     "pyope_sep": 127
+    },
+    {
+     "f": [
+      6,
+      7,
+      8,
+      9,
+      10
+     ],
+     "zero": true,
+     "model_expected": 0.0,
+     "faithful": 85,
+     "pyope": 0,
+     "pyope_sep": 0
+    }
+   ]
+  }
+ ],
+ "data_sha256": "c5c63387f9933e8db4394f1863327e08c02d52788361a0b81047c69b8f1eb95e"
+}

@@ -1,0 +1,540 @@
+{
+ "validator": "validate/validate_extension.py",
+ "inputs": {
+  "results/extension/cell-M3-N6.json": "678a83ae844717a39c3aab8c970b1c0241c031d7ecb09a424d1ea1cf676b7a49",
+  "results/extension/cell-M4-N8.json": "8cf412c05a6be35560abc8826ae85e3fad7dc50394605039f28d7a497bdc1f3d",
+  "results/extension/cell-M5-N10.json": "de1302bf70f1322374828b41682861597aa4ab918d2c20fce0add913eba76bfb",
+  "results/freeze.json": "2b602fcec9060feae16edc094f9ea36b7cce6de78aeb8aaabc16220a52c1620a"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "M3N6 identity M N keys",
+   "ok": true,
+   "detail": "M=3 N=6 keys=20000"
+  },
+  {
+   "name": "M3N6 functions = C(N,M)",
+   "ok": true,
+   "detail": "20 vs 20"
+  },
+  {
+   "name": "M3N6 model sums to 1",
+   "ok": true,
+   "detail": "exact Fraction sum"
+  },
+  {
+   "name": "M3N6 zero_set_size",
+   "ok": true,
+   "detail": "1 vs 1"
+  },
+  {
+   "name": "M3N6 zero_set_uniform_mass",
+   "ok": true,
+   "detail": "1/20"
+  },
+  {
+   "name": "M3N6 arm labels",
+   "ok": true,
+   "detail": "['faithful', 'pyope', 'pyope_sep']"
+  },
+  {
+   "name": "M3N6 pyope counts length and type",
+   "ok": true,
+   "detail": "len 20"
+  },
+  {
+   "name": "M3N6 pyope counts sum to keys",
+   "ok": true,
+   "detail": "20000 of 20000"
+  },
+  {
+   "name": "M3N6 pyope zero_set_count",
+   "ok": true,
+   "detail": "0 vs 0"
+  },
+  {
+   "name": "M3N6 pyope zero_set_mass",
+   "ok": true,
+   "detail": "0/20000"
+  },
+  {
+   "name": "M3N6 pyope gof_vs_ideal_model_p",
+   "ok": true,
+   "detail": "reported 3.53258e-220 bins 19, recomputed 3.53258e-220 bins 19"
+  },
+  {
+   "name": "M3N6 pyope gof_vs_uniform_p",
+   "ok": true,
+   "detail": "reported 0 bins 20, recomputed 0 bins 20"
+  },
+  {
+   "name": "M3N6 pyope_sep counts length and type",
+   "ok": true,
+   "detail": "len 20"
+  },
+  {
+   "name": "M3N6 pyope_sep counts sum to keys",
+   "ok": true,
+   "detail": "20000 of 20000"
+  },
+  {
+   "name": "M3N6 pyope_sep zero_set_count",
+   "ok": true,
+   "detail": "0 vs 0"
+  },
+  {
+   "name": "M3N6 pyope_sep zero_set_mass",
+   "ok": true,
+   "detail": "0/20000"
+  },
+  {
+   "name": "M3N6 pyope_sep gof_vs_ideal_model_p",
+   "ok": true,
+   "detail": "reported 0.851024 bins 19, recomputed 0.851024 bins 19"
+  },
+  {
+   "name": "M3N6 pyope_sep gof_vs_uniform_p",
+   "ok": true,
+   "detail": "reported 0 bins 20, recomputed 0 bins 20"
+  },
+  {
+   "name": "M3N6 faithful counts length and type",
+   "ok": true,
+   "detail": "len 20"
+  },
+  {
+   "name": "M3N6 faithful counts sum to keys",
+   "ok": true,
+   "detail": "20000 of 20000"
+  },
+  {
+   "name": "M3N6 faithful zero_set_count",
+   "ok": true,
+   "detail": "1005 vs 1005"
+  },
+  {
+   "name": "M3N6 faithful zero_set_mass",
+   "ok": true,
+   "detail": "1005/20000"
+  },
+  {
+   "name": "M3N6 faithful gof_vs_ideal_model_p",
+   "ok": true,
+   "detail": "reported 0 bins 19, recomputed 0 bins 19"
+  },
+  {
+   "name": "M3N6 faithful gof_vs_uniform_p",
+   "ok": true,
+   "detail": "reported 0.959873 bins 20, recomputed 0.959873 bins 20"
+  },
+  {
+   "name": "M3N6 reported checks match recomputed",
+   "ok": true,
+   "detail": "{\"mechanism_zero_set_pyope\": true, \"mechanism_zero_set_faithful\": true, \"faithful_uniform\": true, \"pyope_sep_fits_ideal\": true, \"pyope_rejects_ideal\": true}"
+  },
+  {
+   "name": "M3N6 depth_bound = ceil(log2 N)+1",
+   "ok": true,
+   "detail": "4 vs 4"
+  },
+  {
+   "name": "M3N6 faithful depth within bound",
+   "ok": true,
+   "detail": "max 4, mean 2.96525 (per-key depths not in raw output; not recomputable)"
+  },
+  {
+   "name": "M4N8 identity M N keys",
+   "ok": true,
+   "detail": "M=4 N=8 keys=20000"
+  },
+  {
+   "name": "M4N8 functions = C(N,M)",
+   "ok": true,
+   "detail": "70 vs 70"
+  },
+  {
+   "name": "M4N8 model sums to 1",
+   "ok": true,
+   "detail": "exact Fraction sum"
+  },
+  {
+   "name": "M4N8 zero_set_size",
+   "ok": true,
+   "detail": "12 vs 12"
+  },
+  {
+   "name": "M4N8 zero_set_uniform_mass",
+   "ok": true,
+   "detail": "12/70"
+  },
+  {
+   "name": "M4N8 arm labels",
+   "ok": true,
+   "detail": "['faithful', 'pyope', 'pyope_sep']"
+  },
+  {
+   "name": "M4N8 pyope counts length and type",
+   "ok": true,
+   "detail": "len 70"
+  },
+  {
+   "name": "M4N8 pyope counts sum to keys",
+   "ok": true,
+   "detail": "20000 of 20000"
+  },
+  {
+   "name": "M4N8 pyope zero_set_count",
+   "ok": true,
+   "detail": "0 vs 0"
+  },
+  {
+   "name": "M4N8 pyope zero_set_mass",
+   "ok": true,
+   "detail": "0/20000"
+  },
+  {
+   "name": "M4N8 pyope gof_vs_ideal_model_p",
+   "ok": true,
+   "detail": "reported 0 bins 58, recomputed 0 bins 58"
+  },
+  {
+   "name": "M4N8 pyope gof_vs_uniform_p",
+   "ok": true,
+   "detail": "reported 0 bins 70, recomputed 0 bins 70"
+  },
+  {
+   "name": "M4N8 pyope_sep counts length and type",
+   "ok": true,
+   "detail": "len 70"
+  },
+  {
+   "name": "M4N8 pyope_sep counts sum to keys",
+   "ok": true,
+   "detail": "20000 of 20000"
+  },
+  {
+   "name": "M4N8 pyope_sep zero_set_count",
+   "ok": true,
+   "detail": "0 vs 0"
+  },
+  {
+   "name": "M4N8 pyope_sep zero_set_mass",
+   "ok": true,
+   "detail": "0/20000"
+  },
+  {
+   "name": "M4N8 pyope_sep gof_vs_ideal_model_p",
+   "ok": true,
+   "detail": "reported 0.850227 bins 58, recomputed 0.850227 bins 58"
+  },
+  {
+   "name": "M4N8 pyope_sep gof_vs_uniform_p",
+   "ok": true,
+   "detail": "reported 0 bins 70, recomputed 0 bins 70"
+  },
+  {
+   "name": "M4N8 faithful counts length and type",
+   "ok": true,
+   "detail": "len 70"
+  },
+  {
+   "name": "M4N8 faithful counts sum to keys",
+   "ok": true,
+   "detail": "20000 of 20000"
+  },
+  {
+   "name": "M4N8 faithful zero_set_count",
+   "ok": true,
+   "detail": "3450 vs 3450"
+  },
+  {
+   "name": "M4N8 faithful zero_set_mass",
+   "ok": true,
+   "detail": "3450/20000"
+  },
+  {
+   "name": "M4N8 faithful gof_vs_ideal_model_p",
+   "ok": true,
+   "detail": "reported 1.49547e-87 bins 58, recomputed 1.49547e-87 bins 58"
+  },
+  {
+   "name": "M4N8 faithful gof_vs_uniform_p",
+   "ok": true,
+   "detail": "reported 0.930095 bins 70, recomputed 0.930095 bins 70"
+  },
+  {
+   "name": "M4N8 reported checks match recomputed",
+   "ok": true,
+   "detail": "{\"mechanism_zero_set_pyope\": true, \"mechanism_zero_set_faithful\": true, \"faithful_uniform\": true, \"pyope_sep_fits_ideal\": true, \"pyope_rejects_ideal\": true}"
+  },
+  {
+   "name": "M4N8 depth_bound = ceil(log2 N)+1",
+   "ok": true,
+   "detail": "4 vs 4"
+  },
+  {
+   "name": "M4N8 faithful depth within bound",
+   "ok": true,
+   "detail": "max 4, mean 3.3157125 (per-key depths not in raw output; not recomputable)"
+  },
+  {
+   "name": "M5N10 identity M N keys",
+   "ok": true,
+   "detail": "M=5 N=10 keys=20000"
+  },
+  {
+   "name": "M5N10 functions = C(N,M)",
+   "ok": true,
+   "detail": "252 vs 252"
+  },
+  {
+   "name": "M5N10 model sums to 1",
+   "ok": true,
+   "detail": "exact Fraction sum"
+  },
+  {
+   "name": "M5N10 zero_set_size",
+   "ok": true,
+   "detail": "21 vs 21"
+  },
+  {
+   "name": "M5N10 zero_set_uniform_mass",
+   "ok": true,
+   "detail": "21/252"
+  },
+  {
+   "name": "M5N10 arm labels",
+   "ok": true,
+   "detail": "['faithful', 'pyope', 'pyope_sep']"
+  },
+  {
+   "name": "M5N10 pyope counts length and type",
+   "ok": true,
+   "detail": "len 252"
+  },
+  {
+   "name": "M5N10 pyope counts sum to keys",
+   "ok": true,
+   "detail": "20000 of 20000"
+  },
+  {
+   "name": "M5N10 pyope zero_set_count",
+   "ok": true,
+   "detail": "0 vs 0"
+  },
+  {
+   "name": "M5N10 pyope zero_set_mass",
+   "ok": true,
+   "detail": "0/20000"
+  },
+  {
+   "name": "M5N10 pyope gof_vs_ideal_model_p",
+   "ok": true,
+   "detail": "reported 0 bins 231, recomputed 0 bins 231"
+  },
+  {
+   "name": "M5N10 pyope gof_vs_uniform_p",
+   "ok": true,
+   "detail": "reported 0 bins 252, recomputed 0 bins 252"
+  },
+  {
+   "name": "M5N10 pyope_sep counts length and type",
+   "ok": true,
+   "detail": "len 252"
+  },
+  {
+   "name": "M5N10 pyope_sep counts sum to keys",
+   "ok": true,
+   "detail": "20000 of 20000"
+  },
+  {
+   "name": "M5N10 pyope_sep zero_set_count",
+   "ok": true,
+   "detail": "0 vs 0"
+  },
+  {
+   "name": "M5N10 pyope_sep zero_set_mass",
+   "ok": true,
+   "detail": "0/20000"
+  },
+  {
+   "name": "M5N10 pyope_sep gof_vs_ideal_model_p",
+   "ok": true,
+   "detail": "reported 0.284779 bins 231, recomputed 0.284779 bins 231"
+  },
+  {
+   "name": "M5N10 pyope_sep gof_vs_uniform_p",
+   "ok": true,
+   "detail": "reported 0 bins 252, recomputed 0 bins 252"
+  },
+  {
+   "name": "M5N10 faithful counts length and type",
+   "ok": true,
+   "detail": "len 252"
+  },
+  {
+   "name": "M5N10 faithful counts sum to keys",
+   "ok": true,
+   "detail": "20000 of 20000"
+  },
+  {
+   "name": "M5N10 faithful zero_set_count",
+   "ok": true,
+   "detail": "1703 vs 1703"
+  },
+  {
+   "name": "M5N10 faithful zero_set_mass",
+   "ok": true,
+   "detail": "1703/20000"
+  },
+  {
+   "name": "M5N10 faithful gof_vs_ideal_model_p",
+   "ok": true,
+   "detail": "reported 0 bins 231, recomputed 0 bins 231"
+  },
+  {
+   "name": "M5N10 faithful gof_vs_uniform_p",
+   "ok": true,
+   "detail": "reported 0.386051 bins 252, recomputed 0.386051 bins 252"
+  },
+  {
+   "name": "M5N10 reported checks match recomputed",
+   "ok": true,
+   "detail": "{\"mechanism_zero_set_pyope\": true, \"mechanism_zero_set_faithful\": true, \"faithful_uniform\": true, \"pyope_sep_fits_ideal\": true, \"pyope_rejects_ideal\": true}"
+  },
+  {
+   "name": "M5N10 depth_bound = ceil(log2 N)+1",
+   "ok": true,
+   "detail": "5 vs 5"
+  },
+  {
+   "name": "M5N10 faithful depth within bound",
+   "ok": true,
+   "detail": "max 5, mean 3.74829 (per-key depths not in raw output; not recomputable)"
+  },
+  {
+   "name": "seal hash PROTOCOL.md",
+   "ok": true,
+   "detail": "2adec4e3a4337013"
+  },
+  {
+   "name": "seal hash environment/pyproject.toml",
+   "ok": true,
+   "detail": "14a21edd6f8b9cb4"
+  },
+  {
+   "name": "seal hash environment/uv.lock",
+   "ok": true,
+   "detail": "8bffc7c3e94dcafc"
+  },
+  {
+   "name": "seal hash scripts/run_extension.py",
+   "ok": true,
+   "detail": "73f2f81c14165f44"
+  },
+  {
+   "name": "seal hash src/opf.py",
+   "ok": true,
+   "detail": "2469e36a052b4370"
+  },
+  {
+   "name": "seal hash tests/test_opf.py",
+   "ok": true,
+   "detail": "e805be47a4159036"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder: swap two pyope_sep counts at (5,10)",
+   "rejected": true,
+   "failed_checks": [
+    "M5N10 pyope_sep zero_set_count",
+    "M5N10 pyope_sep zero_set_mass",
+    "M5N10 pyope_sep gof_vs_ideal_model_p",
+    "M5N10 reported checks match recomputed"
+   ]
+  },
+  {
+   "name": "score change: pyope_sep model p at (3,6) set to 0.0005",
+   "rejected": true,
+   "failed_checks": [
+    "M3N6 pyope_sep gof_vs_ideal_model_p"
+   ]
+  },
+  {
+   "name": "membership change: 50 pyope keys moved into Z at (4,8)",
+   "rejected": true,
+   "failed_checks": [
+    "M4N8 pyope zero_set_count",
+    "M4N8 pyope zero_set_mass",
+    "M4N8 reported checks match recomputed"
+   ]
+  },
+  {
+   "name": "membership change: one key dropped from faithful at (3,6)",
+   "rejected": true,
+   "failed_checks": [
+    "M3N6 faithful counts sum to keys",
+    "M3N6 faithful gof_vs_uniform_p"
+   ]
+  },
+  {
+   "name": "label flip: pyope and pyope_sep swapped at (3,6)",
+   "rejected": true,
+   "failed_checks": [
+    "M3N6 reported checks match recomputed"
+   ]
+  },
+  {
+   "name": "check flip: pyope_rejects_ideal set false at (5,10)",
+   "rejected": true,
+   "failed_checks": [
+    "M5N10 reported checks match recomputed"
+   ]
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": {
+   "M3-N6": {
+    "pyope_in_Z": 0,
+    "pyope_sep_in_Z": 0,
+    "faithful_in_Z": 1005,
+    "keys": 20000,
+    "pyope_p_vs_model": 3.5325785426499514e-220,
+    "pyope_sep_p_vs_model": 0.8510241763742649,
+    "faithful_p_vs_uniform": 0.9598734540726346,
+    "H1_supported": true,
+    "H2_supported": true,
+    "control_failure": false
+   },
+   "M4-N8": {
+    "pyope_in_Z": 0,
+    "pyope_sep_in_Z": 0,
+    "faithful_in_Z": 3450,
+    "keys": 20000,
+    "pyope_p_vs_model": 0.0,
+    "pyope_sep_p_vs_model": 0.8502265997352358,
+    "faithful_p_vs_uniform": 0.9300954167136427,
+    "H1_supported": true,
+    "H2_supported": true,
+    "control_failure": false
+   },
+   "M5-N10": {
+    "pyope_in_Z": 0,
+    "pyope_sep_in_Z": 0,
+    "faithful_in_Z": 1703,
+    "keys": 20000,
+    "pyope_p_vs_model": 0.0,
+    "pyope_sep_p_vs_model": 0.28477903460899506,
+    "faithful_p_vs_uniform": 0.38605110338372817,
+    "H1_supported": true,
+    "H2_supported": true,
+    "control_failure": false
+   }
+  }
+ },
+ "not_recomputed": [
+  "faithful_depth_max and faithful_depth_mean: per-key depths are not in the raw output; only bound consistency checked"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+  "base": "/",
+  "readySelector": "#app[data-ready]",
+  "retrySelector": "#retry",
+  "errorSelector": "#error",
+  "storageKeys": ["study-055-prefs"],
+  "steps": [
+    {"name": "choose setting 4 8", "actions": [{"click": "[data-cell='1']"}], "expect": [{"text": ["#summary", "70 functions, 12 in pyope's zero set"]}]},
+    {"name": "select a zero-set function", "actions": [{"click": "[data-cell='1']"}, {"select": ["#fn", "0"]}], "expect": [{"text": ["#inspect", "(1, 2, 3, 4)"]}]},
+    {"name": "pin and compare", "actions": [{"click": "[data-cell='0']"}, {"select": ["#fn", "19"]}, {"click": "#pin"}, {"select": ["#fn", "0"]}], "expect": [{"text": ["#inspect", "Pinned"]}]},
+    {"name": "open the paper section", "actions": [{"click": "details summary"}], "expect": [{"visible": "details .detail-body"}]}
+  ],
+  "motion": {"reducedExpect": [{"hidden": "#play"}], "play": "#play", "pausedExpect": [{"text": ["#playstate", "paused"]}]},
+  "export": {"trigger": "#export", "checker": "python3 website/tools/check_export.py {file}"},
+  "colorSchemes": ["dark"],
+  "minTabStops": 8
+}
